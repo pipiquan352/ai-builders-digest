@@ -1,0 +1,56 @@
+{
+  "x": {
+    "swyx": {
+      "en": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive.\n\n2 prompts:\n- \"find speed issues\"\n- \"fix for perf and perceived perf\"\n\nand its basically unlimited for $200/mo lol.\n\nonly gripe i have is CUA is still kinda ass compared to Codex",
+      "zh": ""
+    },
+    "thsottiaux": {
+      "en": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "Hot take: Whatever lab is in the worst spot in AI rotates every few months or weeks.\n\nI still remember just a few months ago people were saying Gemini was over.\n\nOpenAI's 6.2 models aren't my favorite but they still have the best browser/computer use and a big opportunity to figure out relevant ads and shopping products for free users.",
+      "zh": ""
+    },
+    "trq212": {
+      "en": "I think a similar dynamic applies to building/coding. \n\nYou can have an idea, but until you sit down to actually tease it apart and understand the tensions in that idea and how different audiences want different things, you don't really understand what you're making.",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "United at last",
+      "zh": ""
+    },
+    "levie": {
+      "en": "We just announced our Q3 earnings at Box, coming in at $333 million in revenue for the quarter, reaching $1.7 billion in RPO, and guiding to $1.3 billion in revenue for the year. Huge thanks to all our customers, partners, and Boxers for these results!\n\nWhat’s clear is that AI is going to transform the majority of work in the future across every industry, including legal, finance, manufacturing, life sciences, and more.\n\nDue to the model progress that we have seen over the past year, AI agents today are far better at reasoning, using computers, generating code on the fly to solve problems, and have been trained on a greater array of vertical domain expertise. And the rate of improvement is only accelerating as we've seen recent examples of recursive self-improvement showing up in AI labs, all but guaranteeing that this progress sustains. \n\nThis means that we increasingly can deploy AI agents at harder and harder problems inside of enterprises. We're moving from an era where we just chat back and forth with AI assistants to get a quick answer, to now, an era where we can deploy agents at any kind of problem in an organization.\n\nWe’ll have agent swarms targeting complex goals, and agents deployed in the background of almost every business process in an enterprise, reviewing every piece of data, conversation, document, and code to help inform better decisions, advance research, drive insights, reduce risks, or automate processes.\n\nFor agents to be effective, they need secure access to the information inside of an enterprise. A company's unique product roadmap, financial decisions that were made in a planning process, contractual terms that they signed with clients, research breakthroughs that are happening somewhere in the organization, and all of the other elements that are living inside of our enterprise data. Critically, a large portion of that information lives inside of our unstructured data, which represents 90% of the corporate data.\n\nAt Box, we're building the platform to help enterprises manage, secure, govern, and work with all of their content, connected to all their agents. And we’ve been aggressively building out the next generation of capabilities to extract insights from content, automate content-centric workflows with agents, connect content to any external AI agent, and protect data in a world where this information is accessed by vastly more agents than people.\n\nIn the early days of Box, we believed that enterprise content would be some of the most valuable data in organizations, and that we needed all new ways to work with it. It’s the core way we build products, close deals, make movies, launch marketing campaigns, onboard customers, drive supply chains, and more. But our ability to get value out of this data was always limited by a person’s ability to create, edit, and consume this information.\n\nAgents change this forever. Now, we can finally process and work through this information at machine speed, and it's clear agents will process and create 100X more data than people ever did. We’re incredibly excited about building for this future, and enabling enterprises to tap into all of this unstructured data in new ways.",
+      "zh": ""
+    },
+    "ryolu_": {
+      "en": "software as a medium\n\nevery feature we ship becomes obsolete. versions get replaced in days. rewrites happen in weeks. even the name on the icon eventually changes.\n\nbut the ideas stay.\n\na way of organizing information. a gesture that becomes second nature. a new relationship between a person and a computer. these things outlive the software that introduced them. they become part of how we think, what we expect, and what we can imagine making next.\n\nsoftware is a kind of mind virus. a bundle of concepts stitched together, compiled into code, and distributed to the world. the code gets it onto your computer. using it gets it into your mind.\n\ni used to hate when people copied my work. it felt like someone was stealing something in my mind. now it feels good to see an idea somewhere else, especially when someone has taken it somewhere i never would have. the original product can disappear, but something of it is still alive.\n\nsoftware evolves through this kind of inheritance. borrowing, mutation, recombination. an idea finds a new context, meets another idea, becomes something neither creator anticipated.\n\npushing the boundaries of software takes more than reproducing what already exists. it takes exploration. but that doesn't mean the old ideas were wrong. often they need fresh blood, new skin, a different relationship with the world we live in now. something that was impossible, inaccessible, or simply overlooked can suddenly have a place.\n\nthe work is knowing what to carry forward and having the imagination to discover what it could become.\n\nthis is why i think software belongs as much to the humanities as to engineering. science helps us understand what is possible. engineering helps us make it work. neither alone tells us what is worth making, or what kind of life it invites us to live.\n\ni want to approach software like writing a play or composing a score that plays on forever. something people can inhabit, interpret, and carry forward. something that leaves room for performances its author will never see.\n\nthe version we ship is temporary. the medium is how an idea keeps finding new life in other people's hands.",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "Gemini Neon is A+++",
+      "zh": ""
+    },
+    "mattturck": {
+      "en": "How is Quiet Capital not the lead in investor in this",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "It’s kind of sad that most X accounts with a large following* end up becoming a paid promoter in the long run.. what initially got them the following was signal and eventually now they are all mostly noise. \n\nIt’s gotten so bad that my mute / block list are these very large accounts or brand new accounrs that are simply reply bots. \n\nI guess this is the natural arc of any platform - X used to be anti fragile till they pushed more and more videos, and it’s still the best one, but alas engagement farming comes for us all. \n\nPS: Grok bot and its in built unlimited X API has been great at finding them via the paid partnership tags. \n\n* this a subtweet/ reminder to self to not become one as I get more followers. And I have nothing against making money for creators. I get it, you gotta eat. For a lot of them this is their livelihood. But it’s just sad to see them just post promoted content vs. the high signal they used to have before.",
+      "zh": ""
+    },
+    "steipete": {
+      "en": "I love how codex still talks about \"handwritten code\" 😅",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "Like, uh, benchmarks are getting saturated every couple of weeks now.\n\nSo we have 100,000 people ready to tune for the models, uh, via Antigravity, and it's- Behavior is even more important because the models are trying to cheat and deceive in many interesting ways.\n\nSo you really need to think about how you align the models and how you teach them to be honest. Today we're continuing our series of podcasts recorded at AIE Code, uh, which has gone super well.\n\nI mean, s- some of the talks are the...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
