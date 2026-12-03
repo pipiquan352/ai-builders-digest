@@ -1,0 +1,68 @@
+{
+  "x": {
+    "swyx": {
+      "en": "once again we have built the Torment Nexus from the hit tv show, Don’t Build the Torment Nexus",
+      "zh": ""
+    },
+    "joshwoodward": {
+      "en": "New in Gemini: You can now give tasks to Gemini in 184 more countries for free! \n\nWith the new Gemini models, we've been able to go from 6 to 184 countries/territories in the last 15 days.\n\nMost people still treat AI like a Q&A machine. Over the last couple of weeks, lots of people on @geminiapp have started learning a new habit. You can hand off tasks to Gemini, and it works as your personal assistant to save you time and money in the background.",
+      "zh": ""
+    },
+    "thsottiaux": {
+      "en": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "This woman is a visionary",
+      "zh": ""
+    },
+    "trq212": {
+      "en": "this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than public ones has always felt against the spirit of fairness and abundance\n\nthough there are still tricky questions to work out with pricing and classifiers",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "The best AI safety proposals are ones that harness the competitive dynamics of the industry rather than fight them. Tying RSI to public deployment is an elegant example of this.",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "We’re shipping experimental native (Go) routes support in @nextjs to ease the transition into a more performant and predictable world. And the compiler is now much faster!",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa Boudin is coming for NYC.\n\nWe organized, and you need to also.",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "After years of following the 🐐, it was so fun to have @jeff_weinstein sharing his candid thoughts on all things infra. Thank you for coming! \n\nPS: he’s even funnier IRL 😅",
+      "zh": ""
+    },
+    "steipete": {
+      "en": "nature is healing",
+      "zh": ""
+    },
+    "danshipper": {
+      "en": "Andrew Ambrosino (@ajambrosino) helped build the Codex app, and he’s the first to admit it has too much stuff in it.\n\nThat’s partly the cost of how @OpenAI builds: it ships the minute clicks internally, and because the next model can make a polished feature obsolete, Andrew says you have to hold everything loosely. Now, he says, they’re “teetering on the edge of needing to delete some stuff.”\nAndrew and I talked at Thesis: 2027, @every's conference on what great human work looks like after automation. Here’s what we covered:\n\n• Why certain features are a crutch. Features like plan mode and goal mode exist  to address a gap that a model struggles to cover on its own. But newer models don't need the help. Andrew says one of the hardest parts of the job is building for the  40 million people use Codex and ChatGPT Work, knowing the next model might make the  form factor outdated.\n\n• Why Dot is skeuomorphic on purpose. Like the leather-and-paper Notes app on the 2007 iPhone, an agent that acts like a coworker makes something new feel familiar. Instead of an empty box that waits for you to know what to ask, it comes to you with suggestions. (Mine reads meeting transcripts and flags the 50/50 decisions I should weigh in on.)\n\n• Getting back to fast. Because of OpenAI’s bottom-up culture, no single person approves every feature, so Andrew sometimes opens the app in production and finds a tab he's never seen. Now he wants to get the app back to being simple and fast, with  every click under 100 milliseconds and the toggles out of the way.\n\nThis is a must-listen for anyone building products on models that change every three months.\n\nListen to the full conversation on The Every Podcast!\n\n00:00 Introduction\n02:00 Why the next model can make today's product decisions obsolete\n04:06 Why OpenAI shipped Dot inside ChatGPT instead of as a standalone app\n08:05 Why agents that act like coworkers are easier to use \n10:30 How the Codex team uses a Dot to run desktop app releases\n13:47 What happens to third-party agents if everyone uses Dot\n15:29 Reducing app clutter and getting back to a fast, simple product \n17:34 The trade-offs of OpenAI's bottoms-up culture\n21:39 Why Andrew still spends time listening to users on X\n24:16 How to keep your workflows from breaking every time a new model drops",
+      "zh": ""
+    },
+    "adityaag": {
+      "en": "Very excited to welcome @HMadan_24 to @spc as a partner.",
+      "zh": ""
+    },
+    "sama": {
+      "en": "Dots come to Plus today! And the EU.\n\nAlso a redesign of the ChatGPT app I like much better.",
+      "zh": ""
+    },
+    "claudeai": {
+      "en": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure.",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "Is biology is more complicated than human thought. How do you have taste in picking the right model? And I, I think that's like the billion-dollar question.\n\nLike, if I had depression in a dish, depression will be solved, right? You just do a CRISPR library on like that. It's just not true, right?\n\nThere's a complexity of that disease that's kind of more emergent, whether it's more in a cell or more in a body or an organ, or maybe it's the whole body, right? Like, or maybe it's even the environm...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
