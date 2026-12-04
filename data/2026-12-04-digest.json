@@ -1,0 +1,68 @@
+{
+  "x": {
+    "swyx": {
+      "en": "🆕 Deep Dive on Grok Bot 1.0\n\n@poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR.\n\nWe got Lauren and @mattyp at AI Engineer CODE to show us what happens when everyone on the team gets a bot.\n\n02:35 Why agents are showing up as bots\n04:10 Jira from Atlassian\n07:22 What happens when the whole team has bots in Slack\n09:05 Onboarding at Cursor without having to Slack your manager\n09:38 What part of your job would you hire a bot for?\n09:49 Turning feedback on X into work for a bot\n11:36 What shipped in Grok Bot 1.0\n12:37 The bot catches a performance idea Lauren missed in a meeting\n13:45 The bot that brought a katana to a meeting\n15:28 11,000 PRs in a month, and maybe fewer than 20% were new features\n17:24 Lauren’s one-sentence “In Your Own Words” skill\n24:13 Turn past sessions into skills\n26:58 How to grade the same skill across models\n31:44 What the harness still has to do\n34:24 Two coworkers’ bots figure out a PR together\n44:00 Why the bot gets its own VM\n51:38 Why Matt’s walking demos beat more polished videos\n58:05 Why the rewrite gets credit for what the team learned\n1:01:19 How feedback gets straight to the engineers",
+      "zh": ""
+    },
+    "thsottiaux": {
+      "en": "My dot just confirmed that the reset is done",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "This is basically like the AI slop shorts @YouTube shows my kids except for adults.\n\nBoth are very bad.",
+      "zh": ""
+    },
+    "thenanyu": {
+      "en": "uh-oh",
+      "zh": ""
+    },
+    "GoogleLabs": {
+      "en": "🚨NEW EXPERIMENT 🚨\n\nMeet Pillowfort: a new experimental game creation canvas built with and for game makers. Turn an idea or your own sketches into playable, remixable 2D & 3D games with hands-on control at every step.\n\nTry it today at  Available for 18+ in supported countries.",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "Replit-hosted apps now come with post-quantum encryption by default.",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies.\n\nAlso built and open sourced  to check your post-quantum web readiness.",
+      "zh": ""
+    },
+    "levie": {
+      "en": "Every enterprise should assume this is about to be a very big deal. Time to move to post-quantum.",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "This is Jackie Fielder’s fault",
+      "zh": ""
+    },
+    "mattturck": {
+      "en": "Google's Comeback, US vs. China & What Happens Next in AI: My conversation with @natolambert \n\n0:00 Cold open & Intro\n0:53 Neon and Google's comeback\n4:36 What makes an AI research lab culture win\n7:28 Anthropic's culture and its safety blind spots\n9:47 Dario's new essay on pacing the frontier\n11:47 Should labs keep their best models internal?\n13:22 Why readable chain of thought is going away\n16:28 After coding: what AI automates next, and when\n20:45 Why he doubts a software-only singularity\n25:44 Leaving the Allen Institute to start Trillium\n28:57 Why Trillium is a nonprofit, not a startup\n31:25 What open post-training research really costs\n34:07 Post-post-training: customizing open models\n36:26 Can a custom open model keep up with the frontier?\n40:19 If open models aren't cheaper, why use them\n43:26 How open model labs can actually make money\n45:25 What Jensen Huang's return means for open AI\n46:49 Thinking Machines and the state of US open models\n47:42 New US compute rules and China's open labs\n51:00 American AI, Chinese Roots? Who is distilling whom\n55:49 Washington's push to label Chinese AI models\n58:25 Privacy and ownership: the case for open models\n59:46 Open models and cyberattacks: how big is the risk?\n1:03:19 The most exciting open problems in post-training\n1:07:38 Prediction: a biology breakthrough in 2027",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "This happens so often that I’m compelled to share it here..\n\nFounder: our ARR is xM (or xxM)\n\nMe: Incredible progress. How much revenue hit the bank last month? Mostly trying to understand contracted vs live. \n\nFounder: I’ll have to check but on the top of my head.. says 1/50th of the ARR number quoted. \n\nMe: Ok, can you walk me through the bridge then on how you’re calculating revenue? \n\nFounder: mumbles\n\n— \n\nOn separate occasions..\n\nMe: How much runway do you have?\n\nFounder: 18 months\n\nMe: Hmm, but your burn was x amount last month, I don’t see how you can say 18 months. \n\nFounder: Oh but our contracted revenue is x and so if that hits its 18 months. Otherwise its like 4. \n\nMe: Does the contract guarantee the full amount or are there hurdles?\n\nFounder: mumbles\n\n—\n\nFounder: we’re profitable\n\nMe: oh wow, how much profit did you make\n\nFounder: oh, we burned like few hundred K last month\n\nMe: so how are you profitable \n\nFounder: if you remove this, this and this, then on a net basis we are profitable every month.\n\nMe: 😅\n\n—\n\nI get in this era of everybody annualizing everything, you are trying to generate sound bites or show a position of strength and everybody's trying to be creative just so that it gets them the next round or that next news article or helps them hire that talented employee or achieve that unicorn status. \n\nBut at the end of the day, you have to realize you're still running a business and a business has several cold hard truths that may not come before you get the term sheet, but at the closing stage can be considered material enough that the deal may not go through. \n\nSo, at the very least, when an investor is trying to ask questions on the basic health of a business, don't make up new definitions that will hurt you in the long run.\n\nCapital may be abundant, but your time and your reputation are not. Given an option, I would always take the high road.",
+      "zh": ""
+    },
+    "danshipper": {
+      "en": "Come hang!!! It’s gonna be awesome",
+      "zh": ""
+    },
+    "adityaag": {
+      "en": "Inference is going to be the biggest market ever created.\n\n@baseten started at @spc back in 2019, back when BERT &amp; GPT-2 still felt like toy demos. \n\nHuge congratulations to the team.",
+      "zh": ""
+    },
+    "claudeai": {
+      "en": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Claude app on your iPhone to get started.",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "We shipped 11,000 pull requests last month. That does not mean we have 11,000 new features If I didn't have this thing for like a week, I'd be cooked, you know? Like today I'm at AIE.\n\nUh, my bot's attending my meetings for me. I can barely get two bots to talk to each other and be coherent, right? All right. Hey, go chat with Ian's bot and figure this out and come back to us with a p- PR.\n\nHey, listeners. Today we're finally doing a GroqBot episode.\n\nThis is part of our ongoing AIE code coverag...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
