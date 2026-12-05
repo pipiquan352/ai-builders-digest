@@ -1,0 +1,60 @@
+{
+  "x": {
+    "swyx": {
+      "en": "Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we're excited to launch our new FDE @latentspacepod!\n\nThis is the first podcast that @OdeDevs with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B from Ant, Blackstone, Hellman & Friedman, Goldman Sachs etc as a team of ~100 people for a SERVICES business — and why quality FDE is both so hard and so valuable. \n\nstay a while and listen! and subscribe ofc",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "Maybe I'm a dinosaur, but I don't get the hype around cloud threads for everyday knowledge work.\n\n1. They can't use my main browser or computer, so they struggle to work with any site I need to stay signed in to. Yes, I can sign in on a VM, but it logs me out too often.\n\n2. For video editing and content work, I don't want to upload multiple GB to the cloud just to make edits.\n\nI get how cloud threads are great for coding though. \n\nAm I missing something?",
+      "zh": ""
+    },
+    "thenanyu": {
+      "en": "I'm forever long accomplished WoW and Magic players",
+      "zh": ""
+    },
+    "trq212": {
+      "en": "Really glad for all the transparency from AI companies to the public recently.\n\nCan’t overstate how much some of these were closely held secrets.",
+      "zh": ""
+    },
+    "GoogleLabs": {
+      "en": "While building Genie 4, we partnered with filmmakers &amp; artists like Anand Gandhi (@Memewala) and Will (@BLVCKLIGHTai) to push Project Genie on real creative ideas and build a tool that works the way storytellers think.\n\nSee behind-the-scenes here:",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "2.0 is beautiful",
+      "zh": ""
+    },
+    "levie": {
+      "en": "This is increasingly true. Companies that are primarily focused on knowledge work - software, IT, consulting, design, trading, and so on - that get started today easily have a major leg up on any traditional enterprise in their space.\n\nThe way you drive workflows when agents are executing in most of the work, how you manage information so agents and people can easily work together, and even how you think about outputs and goals changes dramatically when you design a company with agents as the central driver of productivity. \n\nThis today lets 10 person companies increasingly act like 100 person companies. And 1,000 person companies eventually will operate with the output of 10,000 person companies. And so on.\n\nAs a result, this will change the competitive dynamics in many industries. Lots of industries will have new startups that start their companies from scratch this way, and deliver for more customers, higher quality, or at lower prices. But also you’ll see adjacent players enter new categories as a result of AI allowing companies to increase their ambitions and get into spaces next to them.\n\nGoing to be a very dynamic period in the coming years, but companies if they choose can totally get ahead of this. This is the work ahead for most organizations.",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents\n\nA new era of scale through agentmaxxing is now here",
+      "zh": ""
+    },
+    "mattturck": {
+      "en": "Introducing Temporary Ventures",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "I have done four (lead) investments in the last two years and all of them have involved some serious miles..\n\n> first was a 3 hour walk in golden gate park. and our quarterly hangouts are still hour long walks in golden gate park.\n\n> second was a 2 hour car drive to tracy to experience the product at multiple locations. \n\n> third was an overnight flight to NY and showing up at the founders house to convince them. \n\n> fourth started out as a 90 minute argument on why this company doesn’t work followed by two hours of why it does. all on the embarcadero. \n\nEven the one I did lose (😢) was a 3 hour walk in crane cove park and followed by a hangout at the rooftop of RH. \n\nI say this not to brag but a self reflection that the best partnerships are forged over time. There is simply no substitute to deeply understanding the person, the business and the market. At least for me. You can accelerate diligence or market understanding maybe but not the feeling. \n\nIt’s also a good signal for me too that if I get the privilege of investing in that company I should ONLY do it if I want the privilege of spending time with them (and vice versa).\n\nAnd yes you often don’t have the luxury of doing this when there’s time pressure and deal heat. But I will often find a way to extend the same amount of time that day!",
+      "zh": ""
+    },
+    "danshipper": {
+      "en": "if you're rewriting your prompts by hand every time a new model comes out, try DSPy\n\nyou give it examples and a way to score the results and it writes the prompts for you\n\n@hammer_mt who runs evals at @every wrote the ultimate guide:",
+      "zh": ""
+    },
+    "adityaag": {
+      "en": "Proud!!!!",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "Ultimately, what we decided is we wanted to build the biggest possible business. We think we're living in a moment now where you can actually build a trillion-dollar services business.\n\nThe legacy services business had a team of 30-something people in there, and when they left off, they delivered the source code in Microsoft Word. And then we operated for, like, two and a half years in obscurity.\n\n[laughs] Like, we were kicking ass the entire time, and nobody knew it except for the people that w...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
