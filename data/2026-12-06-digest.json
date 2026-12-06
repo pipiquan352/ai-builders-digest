@@ -1,0 +1,56 @@
+{
+  "x": {
+    "joshwoodward": {
+      "en": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "Hope his attackers rot in jail",
+      "zh": ""
+    },
+    "AmandaAskell": {
+      "en": "I've been heads down for a bit, what did I miss?",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "I would consider this a real canary for true ASI",
+      "zh": ""
+    },
+    "mattturck": {
+      "en": "Turns out “irrelevant” France actually produces incredible missiles",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame",
+      "zh": ""
+    },
+    "steipete": {
+      "en": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues.",
+      "zh": ""
+    },
+    "adityaag": {
+      "en": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
+      "zh": ""
+    },
+    "sama": {
+      "en": "Very much appreciate this from Anthropic!",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "AI & I by Every": {
+      "en": "Now there's new things we have to think about, which is like the product still has to be an idea.\n\nIt still has to have a vision.\n\nIt still has to have edges.\n\nIt still has to be a complete idea.\n\nAnd now that everyone can throw things in the mix, it's very easy for things to sprawl.\n\nAnd you almost get suburban sprawl in your product.\n\nAnd you got to be careful of that too.\n\nSo that's a new thing we have to keep an eye out for.\n\nBut it's a good problem to have.\n\nBasecamp is one of the most wide...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}

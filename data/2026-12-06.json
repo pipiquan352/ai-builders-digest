@@ -1,0 +1,343 @@
+{
+  "generatedAt": "2026-12-06T21:38:11.381Z",
+  "x": [
+    {
+      "source": "x",
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "tweets": [
+        {
+          "id": "2129386299610267982",
+          "text": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+          "createdAt": "2026-12-06T01:23:50.000Z",
+          "url": "https://x.com/joshwoodward/status/2129386299610267982",
+          "likes": 788,
+          "retweets": 31,
+          "replies": 140,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "tweets": [
+        {
+          "id": "2129282978430001171",
+          "text": "Common sense steps that the US should take in the short term:\n\n1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they're released. \n\n2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.\n\nThere are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.\n\nDonate to Jacky's family here: https://t.co/D3soPXGqzR",
+          "createdAt": "2026-12-05T18:33:16.000Z",
+          "url": "https://x.com/petergyang/status/2129282978430001171",
+          "likes": 61,
+          "retweets": 2,
+          "replies": 10,
+          "isQuote": true,
+          "quotedTweetId": "2129102952338260449"
+        },
+        {
+          "id": "2129229507030831527",
+          "text": "Please donate to Jacky's family here. \n\nThe man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ",
+          "createdAt": "2026-12-05T15:00:48.000Z",
+          "url": "https://x.com/petergyang/status/2129229507030831527",
+          "likes": 8,
+          "retweets": 1,
+          "replies": 1,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2129102952338260449",
+          "text": "Hope his attackers rot in jail https://t.co/1anBTHMX4y",
+          "createdAt": "2026-12-05T06:37:55.000Z",
+          "url": "https://x.com/petergyang/status/2129102952338260449",
+          "likes": 549,
+          "retweets": 7,
+          "replies": 24,
+          "isQuote": true,
+          "quotedTweetId": "2129076819479437681"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Amanda Askell",
+      "handle": "AmandaAskell",
+      "bio": "Philosopher & ethicist trying to make AI be good @AnthropicAI.\nPersonal account. All opinions come from my training data.",
+      "tweets": [
+        {
+          "id": "2129255966562722047",
+          "text": "I've been heads down for a bit, what did I miss?",
+          "createdAt": "2026-12-05T16:45:56.000Z",
+          "url": "https://x.com/AmandaAskell/status/2129255966562722047",
+          "likes": 526,
+          "retweets": 9,
+          "replies": 143,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "tweets": [
+        {
+          "id": "2129380162903130561",
+          "text": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
+          "createdAt": "2026-12-06T00:59:27.000Z",
+          "url": "https://x.com/amasad/status/2129380162903130561",
+          "likes": 189,
+          "retweets": 8,
+          "replies": 37,
+          "isQuote": true,
+          "quotedTweetId": "2128704040280219845"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "tweets": [
+        {
+          "id": "2129406860239520128",
+          "text": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
+          "createdAt": "2026-12-06T02:45:32.000Z",
+          "url": "https://x.com/rauchg/status/2129406860239520128",
+          "likes": 167,
+          "retweets": 5,
+          "replies": 54,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2129391942257746216",
+          "text": "Cool! Will keep getting faster :) https://t.co/dsayFoW73d",
+          "createdAt": "2026-12-06T01:46:15.000Z",
+          "url": "https://x.com/rauchg/status/2129391942257746216",
+          "likes": 85,
+          "retweets": 1,
+          "replies": 12,
+          "isQuote": true,
+          "quotedTweetId": "2129385294978011247"
+        },
+        {
+          "id": "2129347953827668189",
+          "text": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+          "createdAt": "2026-12-05T22:51:28.000Z",
+          "url": "https://x.com/rauchg/status/2129347953827668189",
+          "likes": 830,
+          "retweets": 15,
+          "replies": 86,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "tweets": [
+        {
+          "id": "2129401771231785389",
+          "text": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
+          "createdAt": "2026-12-06T02:25:19.000Z",
+          "url": "https://x.com/garrytan/status/2129401771231785389",
+          "likes": 597,
+          "retweets": 21,
+          "replies": 42,
+          "isQuote": true,
+          "quotedTweetId": "2129017340528660765"
+        },
+        {
+          "id": "2129401196611793354",
+          "text": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD",
+          "createdAt": "2026-12-06T02:23:02.000Z",
+          "url": "https://x.com/garrytan/status/2129401196611793354",
+          "likes": 486,
+          "retweets": 33,
+          "replies": 26,
+          "isQuote": true,
+          "quotedTweetId": "2129220754923278436"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "tweets": [
+        {
+          "id": "2129334177736904812",
+          "text": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
+          "createdAt": "2026-12-05T21:56:43.000Z",
+          "url": "https://x.com/mattturck/status/2129334177736904812",
+          "likes": 4,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": true,
+          "quotedTweetId": "2128599927366300118"
+        },
+        {
+          "id": "2129257899452948713",
+          "text": "Turns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o",
+          "createdAt": "2026-12-05T16:53:37.000Z",
+          "url": "https://x.com/mattturck/status/2129257899452948713",
+          "likes": 76,
+          "retweets": 4,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "tweets": [
+        {
+          "id": "2129344905403412983",
+          "text": "Exhibit 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO",
+          "createdAt": "2026-12-05T22:39:21.000Z",
+          "url": "https://x.com/nikunj/status/2129344905403412983",
+          "likes": 7,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": true,
+          "quotedTweetId": "2127908909394616538"
+        },
+        {
+          "id": "2129290781945213287",
+          "text": "If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq",
+          "createdAt": "2026-12-05T19:04:17.000Z",
+          "url": "https://x.com/nikunj/status/2129290781945213287",
+          "likes": 63,
+          "retweets": 0,
+          "replies": 9,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "tweets": [
+        {
+          "id": "2129344796506657146",
+          "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+          "createdAt": "2026-12-05T22:38:55.000Z",
+          "url": "https://x.com/steipete/status/2129344796506657146",
+          "likes": 1593,
+          "retweets": 31,
+          "replies": 82,
+          "isQuote": true,
+          "quotedTweetId": "2129337079465406498"
+        },
+        {
+          "id": "2129332031926800569",
+          "text": "/r/dot/claw,grokbot or whatever you use these days.",
+          "createdAt": "2026-12-05T21:48:12.000Z",
+          "url": "https://x.com/steipete/status/2129332031926800569",
+          "likes": 8,
+          "retweets": 1,
+          "replies": 1,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2129331569391550546",
+          "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+          "createdAt": "2026-12-05T21:46:21.000Z",
+          "url": "https://x.com/steipete/status/2129331569391550546",
+          "likes": 263,
+          "retweets": 20,
+          "replies": 26,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "tweets": [
+        {
+          "id": "2129159307354931521",
+          "text": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
+          "createdAt": "2026-12-05T10:21:51.000Z",
+          "url": "https://x.com/adityaag/status/2129159307354931521",
+          "likes": 347,
+          "retweets": 40,
+          "replies": 42,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "tweets": [
+        {
+          "id": "2129317661616337322",
+          "text": "The little dot that could: https://t.co/7HH3cayq3f",
+          "createdAt": "2026-12-05T20:51:05.000Z",
+          "url": "https://x.com/sama/status/2129317661616337322",
+          "likes": 359,
+          "retweets": 6,
+          "replies": 59,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2129287327281508447",
+          "text": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
+          "createdAt": "2026-12-05T18:50:33.000Z",
+          "url": "https://x.com/sama/status/2129287327281508447",
+          "likes": 4609,
+          "retweets": 159,
+          "replies": 569,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2129286759980941733",
+          "text": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+          "createdAt": "2026-12-05T18:48:18.000Z",
+          "url": "https://x.com/sama/status/2129286759980941733",
+          "likes": 11306,
+          "retweets": 384,
+          "replies": 493,
+          "isQuote": true,
+          "quotedTweetId": "2128932614069444731"
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "AI & I by Every",
+      "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "url": "https://www.youtube.com/watch?v=8EVMh017XPk",
+      "publishedAt": "2026-12-04T18:53:36.000Z"
+    }
+  ]
+}
