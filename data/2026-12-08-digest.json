@@ -1,0 +1,48 @@
+{
+  "x": {
+    "swyx": {
+      "en": "🆕 The Case for AI Systems Engineering\n\n\n\n\"Software is solved\"\n\"Taste is the bottleneck\"\n\"Ambition is the bottleneck\"\n\"Try my skill, it changes everything\"\n\"Introducing NewModel, our most powerful model yet\"\n\nCool... but fundamentally unserious!\n\nAI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. \n\nnew talk livestreaming now at @aiDotEngineer Sydney! \n\nthanks for having me!",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "I have seen alot of politicians post about Jacky along the lines of \"my heart goes out to...\" and \"my thoughts and prayers are with...\" \n\nI have not seen a single one list what specific policies they're actually going to fight for to make sure this doesn't happen again and to make NYC's subways safe.\n\nIt's hard not to be disillusioned by all this.",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "Respect to the Anything team for what they built and thank you for entrusting us with your users.\n\nTo the Anything community: welcome to Replit! We’re excited to have you and look forward to helping you continue building 🚀",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed.",
+      "zh": ""
+    },
+    "levie": {
+      "en": "Such a huge opportunity in the implementation layer of AI right now. \n\nAlmost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep coming. \n\nMost organizations are still stuck in thinking about AI as a tool you chat with, instead of a system that helps automate work for you. The difference in how you implement these two approaches is massive. One is about end users self adopting the tech to improve their personal productivity, the other is about reimagining the underlying business outcome.\n\nFew companies are filled with talent that can drive the fusion of technology and process. It’s a rare skill, and even if you have it, often your view of the tech is what’s out of date and falls behind. Tons of opportunity for the FDEs and firms that can actually help enterprises rewire their organizations to the full benefit of AI. And it’s not a one time thing. \n\nOne of the challenges with the rate of AI progress is that you have to regularly go back and try the thing that didn’t work before to see if it now works, and you have to constantly re-implement the thing that was working to get far more output from it. \n\nIn every other form of technology the updates are relatively slow and far more linear in most cases making it much easier to keep track of. This is hard enough for individuals to keep up, and often even harder for large enterprises. This is why there’s so much opportunity.",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "Virtue signal and bad outcomes in college admissions looks like this\n\nReform the University of California system",
+      "zh": ""
+    },
+    "mattturck": {
+      "en": "Non-AI founder at a VC event",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge an arm and leg, so decided to put Neon, Astra and Fable to work..\n\n(Re) introducing Nock. Drop your deck or memo, get human-like feedback, fully local to your setup.\n\nHad so much fun grading a LOT of outputs over the last two weeks and having each model continuously neg each other. \n\nIt’s not perfect by any means but early feedback is positive from the six founders that I sent this to. \n\nTry it and roast / give feedback!",
+      "zh": ""
+    },
+    "sama": {
+      "en": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "Everyone was focusing on RL basically. And I'm seeing actually a big comeback on the pre-training side. Agents can really write great kernels. That was not the case last year. It, it has nothing to do with four at all.\n\nUm, like they completely changed the architecture. So I remember people were calling this like you should call this V- DCV5. Hi, we're in the remote studio with the Alphacive team. Welcome back, guys. How you doing?\n\nGood. Thanks for having us. Um, can everyone say hi and maybe l...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
