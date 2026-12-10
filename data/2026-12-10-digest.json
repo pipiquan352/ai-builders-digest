@@ -1,0 +1,52 @@
+{
+  "x": {
+    "swyx": {
+      "en": "welcome to stage 5 of the simulation: from virtualized reality to post reality",
+      "zh": "欢迎来到模拟的第五阶段：从虚拟现实到后现实"
+    },
+    "joshwoodward": {
+      "en": "An image experience made by people who make images",
+      "zh": "由图像制作者创造的图像体验"
+    },
+    "thsottiaux": {
+      "en": "Someone said \"big\" on slack, and I agree",
+      "zh": "有人在 Slack 上说“大”，我同意"
+    },
+    "petergyang": {
+      "en": "\"I rise today to honor the life of Jia Cai Jacky Liang. Jacky came to this country in pursuit of the American dream.\n\nAs a chef he worked six days a week for over 11 hours a day to provide for his wife, son, and mom who still does not know of his death.\n\nBut Jacky had dreams of his own too. He was preparing to open a food truck, studying English in hopes of one day becoming a US citizen, and looking forward to visiting family in China this December.\n\nThose dreams were shattered by a senseless act of violence which was felt not only by his loved ones and Asian New Yorkers but in diverse communities across the nation who saw themselves in Jacky.\"\n\nHeartbreaking. Rest in peace Jacky 💔",
+      "zh": "“我今天起立是为了纪念贾才梁学友的一生。学友来到这个国家是为了追求美国梦。\n\n作为一名厨师，他每周工作六天，每天工作超过 11 个小时，以供养妻子、儿子和尚不知道他去世消息的母亲。\n\n但杰基也有自己的梦想。他正准备开一辆餐车，学习英语，希望有一天能成为美国公民，并期待今年 12 月去中国探望家人。\n\n这些梦想被毫无意义的暴力行为击碎，不仅他的亲人和亚裔纽约人感受到了这种感觉，全国各地的不同社区也感受到了这种暴力，他们在杰基身上看到了自己。”\n\n令人心碎。杰克安息吧💔"
+    },
+    "thenanyu": {
+      "en": "as agents get smarter, software should get dumber. the biggest test of incumbents is whether they are willing to drop features that were loved by legacy users",
+      "zh": "随着代理变得更加聪明，软件应该变得更加愚蠢。对现有企业最大的考验是他们是否愿意放弃老用户喜爱的功能"
+    },
+    "amasad": {
+      "en": "The Mechanical Turk",
+      "zh": "机械土耳其人"
+    },
+    "rauchg": {
+      "en": "The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past 100+ years. What’s different now is just how much faster the best will come.",
+      "zh": "最好的尚未到来。您以前就听说过，因为我们在过去 100 多年里取得了令人难以置信的集体进步。现在的不同之处在于，最好的到来的速度会快得多。"
+    },
+    "garrytan": {
+      "en": "Time to lock in\n\nAt the dawn of superintelligence it is a true gift to bring these capabilities to government",
+      "zh": "锁定时间\n\n在超级智能的黎明之际，将这些能力带给政府是一份真正的礼物"
+    },
+    "danshipper": {
+      "en": "lfg",
+      "zh": "LFG"
+    },
+    "claudeai": {
+      "en": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.\n\nAvailable on all Claude plans in the US.",
+      "zh": "借助 Claude 中的 QuickBooks，您现在可以对企业交易进行分类、核对帐户并管理账单。您在保存更改之前先查看并批准更改。\n\n适用于美国的所有 Claude 计划。"
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "It's like, uh, we're paying now let, let's say like $2 million per month, uh, to our creators. It's like four times as much, uh, as last year. Uh, yeah. You get one API key- So why-...\n\nyou get access to 100,000 of services because, like, if, if we want agents to, to, to complete ever longer jobs and more complicated ones, uh, at some point we'll have to give them money and, uh, some, uh, like, economic autonomy.\n\nHey, everyone. Svik's here. I've been having this debate on Twitter recently about...",
+      "zh": "就像，呃，我们现在每月向我们的创作者支付 200 万美元。好像是去年的四倍。呃，是的。您获得一个 API 密钥 - 那么为什么 -...\n\n你可以获得 100,000 项服务，因为，如果，如果我们希望代理人完成更长的工作和更复杂的工作，呃，在某些时候我们将不得不给他们钱，以及，呃，一些，呃，比如经济自主权。\n\n嘿，大家。斯维克来了。我最近在 Twitter 上进行了一场辩论",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
