@@ -1,0 +1,76 @@
+{
+  "x": {
+    "swyx": {
+      "en": "ok who do i gotta ask to host NeurIPS 2027 satellite in SF?\n\nwe host good conferences",
+      "zh": ""
+    },
+    "joshwoodward": {
+      "en": "Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch. The audio is great - so good for phone calls on the go or listening to music.",
+      "zh": ""
+    },
+    "bcherny": {
+      "en": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.\n\nReally excited that it’s out of research preview and in many more places today. No waitlist on Pro, Max, Ultra and Team plans where it’s available. Try it and tell me what you’d change.",
+      "zh": ""
+    },
+    "thsottiaux": {
+      "en": "Entering an era of leaps and breakthroughs",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about various missing features and let's just say they're cooking something with the harness akin to the jump from Gemini 3.5 to Neon.",
+      "zh": ""
+    },
+    "thenanyu": {
+      "en": "product manager",
+      "zh": ""
+    },
+    "realmadhuguru": {
+      "en": "model intelligence is growing exponentially. can our larp game keep up ?\n\nit’s been a great year for larping on X -  we pretended to be mind blown over navier stokes and riemann hypothesis like we’ve been thinking about it our whole life, argued about what true math is and confidently posted about p = bqp .\n\nbut our larping needs to generalize across domains. \n\nsoon there will be breakthroughs in biology, medicine, and materials science. \n\nwe’ll need to develop strong opinions on all of them within hours.\n\nprepare.",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging Face.\n\nCOME AND TRACE IT.",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "We’ll look back on our pre-AI software engineering and think: “we accomplished all of that by hand!?”",
+      "zh": ""
+    },
+    "levie": {
+      "en": "Whatever you want to call these roles, keeping up with the pace of change in AI is insanely hard which is why there’s substantial arbitrage in being able to bridge the frontier of AI with the the real work inside companies.\n\nImplementing AI in enterprises is often hard enough due to the technical and process change required, but the pace of change multiplies the complexity. Almost weekly there’s a new harness best practice, a new model, a new category of capability that’s been unlocked, a new security paradigm, an entirely new way to orchestrate agents, and so on. Some of the advancements build on prior ideas, other times new systems obliterate the old ones. Keeping track is which alone is insanely hard.\n\nThis is why there’s a ton of opportunity in the diffusion of AI. Every enterprise on the planet is going to struggle with keeping up, not just with the tech, but also evolving their processes to modernize in a way to use the tech. \n\nSo many opportunities in very vertical and segment across:\n\n1. AI and FDE roles inside companies to help them transform \n\n2. Deployment cos that help bring the best practices into companies \n\n3. Applied AI companies that deliver end-to-end solutions vs. horizontal building blocks \n\n4. Services firms that are agent-native that just deliver the full outcome to the customer so they don’t even worry about it",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "Speech to speech is a huge deal for multi-modal models doing real work",
+      "zh": ""
+    },
+    "mattturck": {
+      "en": "So Datadog built a database on ClickHouse's turf; ClickHouse had been building into Datadog's turf; everyone overlaps with Databricks, which overlaps with Snowflake &amp; ClickHouse, and Microsoft competes &amp; partners with all of them\n\nFollow for more helpful data infra clarification",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "Excited to head home (Ahmedabad) after what seems like an eon. \n\n(Sent in the ✈️ courtesy @Starlink)",
+      "zh": ""
+    },
+    "steipete": {
+      "en": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month.",
+      "zh": ""
+    },
+    "danshipper": {
+      "en": "proud that @every is a small early investor \n\nNicole is killing it!!",
+      "zh": ""
+    },
+    "claudeai": {
+      "en": "Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You can also tell it once which steps it can take without asking.\n\nIt's still designed to ask for your approval before higher-risk actions like payments and deletions.",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "Um, so we, we started Lovable with, uh, really the vision, the, the last piece of software. I thought, \"Okay, I'll, I'll go and create this thing, and then it will create everything else and, and we're done.\"\n\nIt, it honestly didn't quite work. It's 2026, you guys are a 20 plus billion dollar company now. Hey everyone. Today we're coming to you live from NeurIPS in Sydney, where we've just done AEI Sydney.\n\nIt was a beautiful conference, so you all go check out the live stream.\n\nBut we're gonna ...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
