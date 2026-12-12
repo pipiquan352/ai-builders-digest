@@ -1,0 +1,80 @@
+{
+  "x": {
+    "swyx": {
+      "en": "our ai tracker is here",
+      "zh": ""
+    },
+    "thsottiaux": {
+      "en": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS and Blender. \n\nI pointed it to the video trailer itself, set it to extra high, and gave it 5 revision attempts.\n\nHere's a side by side collage. It's decent but I was expecting better.\n\nAny tips? Am I doing something wrong?",
+      "zh": ""
+    },
+    "thenanyu": {
+      "en": "old gf and new gf are friends",
+      "zh": ""
+    },
+    "realmadhuguru": {
+      "en": "How to write docs in 2026:\n\nBased:\nDump your thoughts into AI.\nKick off multiple parallel agents.\nGive increasingly nitpicky feedback.\n3 days and 50 versions later, give up and write the doc yourself.\nTell everyone a fleet of agents did the heavy lifting.\n\nCringe:\nOpen an empty doc.\nStare at it.\nWrite every word yourself.\nFeel stuck.\nFight through it.\nFinish in a day.\nGet called a boomer.",
+      "zh": ""
+    },
+    "trq212": {
+      "en": "you have to start somewhere",
+      "zh": ""
+    },
+    "GoogleLabs": {
+      "en": "Did you know that anyone can experience Project Genie live? No subscription or invite required!\n\nJust sign in, drop into a live session, and help steer events in real time alongside others. Ready to host your own? Google AI Ultra subscribers can pick from the livestream apps and go live today.\n\nTry it today:",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through!",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm remembers…",
+      "zh": ""
+    },
+    "alexalbert__": {
+      "en": "They let me host a podcast\n\nIf you could ask anyone at Anthropic one question, what would it be? Hard ones welcome\n\nReply here or send a voice note to podcast at anthropic dot com and you might end up on the show",
+      "zh": ""
+    },
+    "levie": {
+      "en": "GPT-6.3 Astra is another insane jump in model progress across a variety of domains. \n\nThe biggest implication from Astra (and the latest class of models) is that anything adjacent to coding is going to be in for a major step up in acceleration. \n\nWe tend to think of progress in code as just being related to software engineering tasks. But in reality, coding bleeds directly into a number of other domains like design, cyber, manufacturing, life sciences, architecture, and tons of other fields.\n\nAs agents can use computers, leverage any tool, or write code to solve any problem, they can bring automation to a wider variety of tasks.",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "Protect general purpose technologies against monopoly capture, and every American wins",
+      "zh": ""
+    },
+    "mattturck": {
+      "en": "New level of success in tech unlocked: are you even adorable",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "I’m excited for 6.3 Astra but @OpenAI what in the model picker is going on here..\n\nWhat’s default vs latest vs 6.3 Astra?\n\nEven someone like me that spends 3 hours+ a day on models, I can no longer understand what to use for what 😅",
+      "zh": ""
+    },
+    "steipete": {
+      "en": "persistent reasoning is way better than /goal",
+      "zh": ""
+    },
+    "danshipper": {
+      "en": "here's how Astra 6.3 writes vs other frontier models\n\neach line is a sentence as long as its word count, when a new sentence starts the line turns right. grey is meta commentary\n\nyou can see astra has short sentences and short answers. its concision is its strenght and its weakness\n\nyou can also see why people love Neon—its shapes are just fresh:",
+      "zh": ""
+    },
+    "sama": {
+      "en": "GPT-5.2 launched a year ago today\n\n🫡",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "The MAD Podcast with Matt Turck": {
+      "en": "Speaker 1 | 00:00 - 00:27\nOver the next six to twelve months, every piece of software will probably need to be rewritten or at least parts of it will need to be rewritten, which is crazy and a little bit scary. Now is the time to, pardon my language, but haul ass and make these changes because the reality is, like, if you were to if you were to ask me in 2024 the odds that the Riemann hypothesis would be proven in 2026, I would have said, what... Put a gun to my head, take all my money. There's ...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
