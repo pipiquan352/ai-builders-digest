@@ -1,0 +1,76 @@
+{
+  "x": {
+    "swyx": {
+      "en": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed",
+      "zh": "6 个月前，计算机的使用被认为“太慢”，需要一种新的培训模式"
+    },
+    "joshwoodward": {
+      "en": "🎉 LAUNCH DAY\n\nThe new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea.\n\nWe’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :)\n\nYour normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness.\n\nEnjoy today’s big update!",
+      "zh": "🎉 启动日\n\n新的 Gemini 代理是一条连续的线索，就像给值得信赖的助手发短信询问快速问题和背景任务一样。它是免费的，并于今天开始在美国、加拿大、澳大利亚和韩国推出。\n\n我们已经在内部和值得信赖的测试人员中使用它一段时间了，上周它跨越了一个重要的门槛：当我们暂时关闭它时，人们抱怨并希望将其恢复。 :)\n\n您的正常聊天不会有任何进展。它们仍然是写作、编码和深度工作的最佳场所。我们已经在内部测试升级后的聊天工具，该工具将与今天的新代理工具相匹配。\n\n享受今天的重大更新吧！"
+    },
+    "thsottiaux": {
+      "en": "48 days later\n\nNarrator: It turns out, they indeed had locked in.",
+      "zh": "48天后\n\n旁白：原来，他们确实已经锁定了。"
+    },
+    "petergyang": {
+      "en": "Ok so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have",
+      "zh": "好吧，让 Skydive 更快地使用计算机的是能够理解视频和音频的模型，据我所知，OpenAI 和 Gemini 现在都拥有这些模型"
+    },
+    "GoogleLabs": {
+      "en": "One of our favorite aspects of building Pillowfort was getting to partner with real design studios to see how they used the tool, what clicked, and how it could naturally integrate into their existing workflows.\n\nHere's behind the scenes with @ustwo building their game Hoard. To play or remix Hoard head to our showcase at",
+      "zh": "在构建 Pillowfort 过程中，我们最喜欢的方面之一是与真正的设计工作室合作，看看他们如何使用该工具、点击了什么以及它如何自然地集成到他们现有的工作流程中。\n\n以下是 @ustwo 构建游戏 Hoard 的幕后花絮。要演奏或混音 Hoard，请前往我们的展示厅："
+    },
+    "rauchg": {
+      "en": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. \n\nA team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions.",
+      "zh": "最好的代理界面@bot，现在得到最好的部署基础设施@vercel的支持。 \n\n@bot 团队现在可以构建和运营“任何类型”、“任何规模”的端到端在线业务。从一位游客到数十亿游客。"
+    },
+    "alexalbert__": {
+      "en": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark\n\nSoon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing",
+      "zh": "这将是我小时候的梦想。一个人工智能会看着你工作并指导你建造任何你想要的东西，就像你是托尼·斯塔克一样\n\n很快，举起相机并接受从焊接到高尔夫挥杆等任何事情的实时指导将成为常态"
+    },
+    "levie": {
+      "en": "This post captures a big chunk of what moats will look like in the future. \n\nYou have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on. \n\nAll of this will come out orders of magnitude faster than before, which means your moat can’t precisely just be the digital output of your organization as it often could have been in some areas in the past.\n\nIf that’s the case, then moats over the long run are things that can’t be accelerated at that rate for some other reason, like laws of physics issues, network efforts amongst users or customers, building trust with customers, amassing or acquiring large amounts of data, dealing with regulations or IP deeply, building unique expertise or insights based on customer feedback loops that can’t be captured in the models for some reason, and so on. \n\nFor now, AI can’t accelerate these areas nearly at the rate of anything digital. Over time, some of the strength of these moats will reduce, but in general it’s a safer bet than the alternatives. The key is to figure out which ones to hone.",
+      "zh": "这篇文章描述了未来护城河的大部分内容。 \n\n您必须假设处理或生产任何数字化产品所需的时间和精力至少加速了 100 倍。软件、研究、见解、网络决策、娱乐、制造设计等等。 \n\n所有这些都会比以前快几个数量级，这意味着您的护城河不能完全像过去某些领域那样只是组织的数字输出。\n\n如果是这样的话，那么从长远来看，护城河就是由于其他原因而无法以该速度加速的事情，例如物理定律问题、用户或客户之间的网络努力、与客户建立信任、积累或获取大量数据、深入处理法规或知识产权、基于客户反馈循环建立独特的专业知识或见解，而这些反馈循环因某种原因而无法在模型中捕获，等等。 \n\n目前，人工智能还无法以任何数字技术的速度加速这些领域的发展。随着时间的推移，这些护城河的强度会减弱，但总的来说，它比其他选择更安全。关键是要弄清楚哪些是需要磨练的。"
+    },
+    "garrytan": {
+      "en": "Jacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from an 11-hour shift when he was beaten on a Brooklyn subway platform. He died nine days later.\n\nWhat does justice look like for his family? And how do we make sure Asian Americans are protected?\n\nTonight at 7 PM Pacific, join Dion Lim, the Liang family's attorney Jennifer Wu, Santa Clara County prosecutor Paul Jhin and Bay Area survivors of violence at the Commonwealth Club in San Francisco.\n\nFree to attend in person or online.",
+      "zh": "42岁的梁学友是一位父亲，也是一位粤菜厨师。他在布鲁克林地铁站台上遭到殴打，当时他值班 11 个小时，正在回家的路上。九天后他去世了。\n\n对于他的家人来说，正义是什么样的？我们如何确保亚裔美国人受到保护？\n\n今晚太平洋时间晚上 7 点，与迪翁·林 (Dion Lim)、梁氏家族的律师詹妮弗·吴 (Jennifer Wu)、圣克拉拉县检察官保罗·金 (Paul Jhin) 以及湾区暴力幸存者一起在​​旧金山的英联邦俱乐部 (Commonwealth Club) 会面。\n\n免费亲自或在线参加。"
+    },
+    "mattturck": {
+      "en": "Truly a thing of beauty when a business keeps accelerating and compounding at scale.  Congrats @ceo_clickhouse and team.",
+      "zh": "当企业不断加速并大规模复合时，这确实是一件美妙的事情。  恭喜@ceo_clickhouse 和团队。"
+    },
+    "nikunj": {
+      "en": "The magic box has finally arrived.. \n\nAnd its no surprise its @AriX and the Sky team that have delivered it. \n\nCan’t wait to try this out! \n\nFull post from Oct 24:",
+      "zh": "魔盒终于来了 \n\n@AriX 和 Sky 团队交付它也就不足为奇了。 \n\n迫不及待地想尝试一下！ \n\n10 月 24 日全文："
+    },
+    "steipete": {
+      "en": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start.",
+      "zh": "由于 Astra 本身就可以理解音频和视频，而不是依赖技巧或转录，因此许多用例都变得更好、更快、更便宜。这只是开始。"
+    },
+    "danshipper": {
+      "en": "my vibe check of Skydive from OpenAI:",
+      "zh": "我对 OpenAI 的 Skydive 进行了检查："
+    },
+    "adityaag": {
+      "en": "I don't think Apple has any clue about how much their software/OS/app stack is getting disrupted right now.\n\nAnd yes sure, let's keep on talking about SiriAI which can't even do speech-to-text.",
+      "zh": "我认为苹果不知道他们的软件/操作系统/应用程序堆栈现在受到了多大程度的干扰。\n\n是的，当然，让我们继续讨论 SiriAI，它甚至不能进行语音转文本。"
+    },
+    "sama": {
+      "en": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
+      "zh": "跳伞速度非常快，如果运行良好，您会感觉自己像个超级英雄。\n\n这是一个小小的提醒，提醒我们技术可以进步多少。"
+    },
+    "claudeai": {
+      "en": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android.",
+      "zh": "与 Claude 一起制作您自己的主屏幕小部件。\n\n描述您想看到的内容，例如下次会议的笔记或匹克球记分牌，然后克劳德构建它。小部件可以从您连接的应用程序中提取并保持最新状态。\n\n目前在 iOS 和 Android 上处于测试阶段。"
+    }
+  },
+  "podcasts": {
+    "Unsupervised Learning": {
+      "en": "Speaker 1 | 00:00 - 00:22\nI would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's obviously been a really critical aspect of this and has changed things pretty dynamically. But frankly, there's actually a core premise that he had there, which is that we had exhausted the entire public Internet, and there was only one Internet, and there was...",
+      "zh": "演讲者 1 | 00:00 - 00:22\n我肯定会说伊利亚总体上是对的，但我确实认为他在这一点上错了。我认为一个重要的部分是合成数据作为突破数据墙的一种方式的重要性。这显然是一个非常关键的方面，并且已经相当动态地改变了事情。但坦白说，他那里其实有一个核心前提，那就是我们已经用尽了整个公共互联网，而且只有一个互联网，而且有一个互联网。",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
