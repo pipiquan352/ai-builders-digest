@@ -2,73 +2,73 @@
   "x": {
     "swyx": {
       "en": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod!",
-      "zh": "很高兴能够报道 TerminalBench、Harbor 的崛起，以及现在 Pod 上的 @ManifestHQ！"
+      "zh": ""
     },
     "joshwoodward": {
       "en": "🎉 Now rolling out: Lyria 4 (“Nano Banana for music”)\n\nLyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a great chorus. But now you can now swap stems or genres, rewrite lyrics, translate vocals, or build around your own recordings without starting over. Try the full experience in @GoogleFlowMusic ( or the Gemini API.\n\nWhat’s new:\n- conversational editing of stems, genres, lyrics\n- studio-grade 48kHz tracks up to 5 minutes\n- lyric translation in 28 languages\n- turn a hummed melody into an instrument\n- inpainting and extending\n- co-created with artists",
-      "zh": "🎉 现已推出：Lyria 4（“音乐用纳米香蕉”）\n\nLyria 4 将音乐生成转变为联合制作。一座糟糕的桥梁曾经意味着毁掉一支伟大的合唱团。但现在您可以交换词干或流派、重写歌词、翻译人声或围绕您自己的录音进行构建，而无需重新开始。尝试@GoogleFlowMusic（或Gemini API）的完整体验。\n\n新内容：\n- 对话式编辑词干、流派、歌词\n- 录音室级 48kHz 曲目长达 5 分钟\n- 28 种语言的歌词翻译\n- 将哼唱的旋律变成乐器\n- 修复和扩展\n- 与艺术家共同创作"
+      "zh": ""
     },
     "thsottiaux": {
       "en": "Skydive + GPT-6.3 Astra in persistent mode",
-      "zh": "持久模式下的 Skydive + GPT-6.3 Astra"
+      "zh": ""
     },
     "petergyang": {
       "en": "I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about:\n\n1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it's explore -> fight -> upgrade. Without a fun core loop, you don't have a game.\n\n2. Progression: As players keep going through your core loop, how can they feel a sense of progression? In a RPG, that could be earning XP/coins, unlocking a skill tree, getting more levels, etc. Without progression, your game will be boring as hell no matter how good the graphics are.\n\nIf you're vibe coding a game you shouldn't run some loop to make the graphics as good as they can be (while the game is as boring as it can be), you should focus on nailing the above with some prototype first and getting it into the hands of players for feedback.\n\nI haven't played either xQc or poteto's games but 99% of the AI game slop I see on here don't have either of the above and are just optimized for graphics and engagement on X.",
-      "zh": "我花了 3 年的时间致力于分析和工具，并研究了最好的 Roblox 游戏，然后再对您需要考虑的任何内容进行编码：\n\n1. 核心循环：让游戏变得有趣的核心游戏循环是什么？例如，在RPG中，它是探索->战斗->升级。没有有趣的核心循环，就没有游戏。\n\n2. 进步：当玩家不断经历你的核心循环时，他们如何感受到进步感？在角色扮演游戏中，这可能是赚取 XP/金币、解锁技能树、获得更多关卡等。如果没有进展，无论图形多么出色，你的游戏都会很无聊。\n\n如果你正在对游戏进行氛围编码，那么你不应该运行一些循环来使图形尽可能好（尽管游戏尽可能无聊），你应该专注于首先用一些原型来确定上述内容，然后将其交到玩家手中以获取反馈。\n\n我没有玩过 xQc 或 poteto 的游戏，但我在这里看到的 99% 的 AI 游戏都没有上述任何一个，只是针对 X 上的图形和参与度进行了优化。"
+      "zh": ""
     },
     "trq212": {
       "en": "The top two steams on Twitch are vibe coding",
-      "zh": "Twitch 上排名前两位的蒸汽是氛围编码"
+      "zh": ""
     },
     "GoogleLabs": {
       "en": "🎶 Lyria 4 is available now in Google Flow Music 🎵\n\n🎙️ Try it todayyyyy\n\n(note: this post is designed to be sung out loud to all of your friends, family, coworkers, etc)",
-      "zh": "🎶 Lyria 4 现已在 Google Flow Music 中推出 🎵\n\n🎙️今天就试试吧yyyy\n\n（注：这篇文章的目的是大声唱给你所有的朋友、家人、同事等）"
+      "zh": ""
     },
     "amasad": {
       "en": "If the universe will eventually be teeming with an astronomical number of digital minds, why do we find ourselves alive at the precise moment we’re about to create the first one?",
-      "zh": "如果宇宙最终将充满天文数字的数字思维，为什么我们会在即将创造第一个数字思维的那一刻发现自己还活着？"
+      "zh": ""
     },
     "levie": {
       "en": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies.\n\nThings will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service. When you have swarms of agents that use tools 100X faster (or in parallel) compared to people, everything will need to change.\n\nWe’re seeing signs of this in search, finance, infra, coding, 3D modeling, and other categories but the list will eventually be far longer. Cyber, manufacturing, life sciences, commerce, knowledge worker tools, and on and on. \n\nEssentially any area where agents can usefully parallelize work, and where that parallelization throughput is slowed down due to friction in tools that humans needed, will be rebuilt for agents. It may happen slowly and subtly, but agents will eventually prefer the tools built for them, and those will become better and better until they topple the historical ones.\n\nThe internet and software will largely be built primarily for agents to be productive over time.",
-      "zh": "关键点在这里。从字面上看，我们现在所看到的人工智能几乎所有内容仍然是关于代理利用我们已经使用的工具。而且他们的生产力仍然非常高。 But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies.\n\nThings will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service.当大量代理使用工具的速度比人类快 100 倍（或并行）时，一切都需要改变。\n\n我们在搜索、金融、基础设施、编码、3D 建模和其他类别中看到了这种迹象，但这个列表最终会更长。网络、制造、生命科学、商业、知识工作者工具等等。 \n\nEssentially any area where agents can usefully parallelize work, and where that parallelization throughput is slowed down due to friction in tools that humans needed, will be rebuilt for agents. It may happen slowly and subtly, but agents will eventually prefer the tools built for them, and those will become better and better until they topple the historical ones.\n\nThe internet and software will largely be built primarily for agents to be productive over time."
+      "zh": ""
     },
     "ryolu_": {
       "en": "added ferries, towns, better lighting\nalso as a mac screensaver\n\ndownload here:",
-      "zh": "添加渡轮、城镇、更好的照明\n也可作为 Mac 屏幕保护程序\n\n在这里下载："
+      "zh": ""
     },
     "garrytan": {
       "en": "It’s a pattern 😞",
-      "zh": "这是一个图案😞"
+      "zh": ""
     },
     "mattturck": {
       "en": "𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.",
-      "zh": "𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.)：一个名词短语，指的是说服大公司 Anthropic 不能做你开箱即用的东西的过程。"
+      "zh": ""
     },
     "nikunj": {
       "en": "Textile shopping is so much fun\n\n📍old city, ahmedabad",
-      "zh": "购买纺织品真是太有趣了\n\n📍艾哈迈达巴德老城区"
+      "zh": ""
     },
     "steipete": {
       "en": "slick.",
-      "zh": "光滑的。"
+      "zh": ""
     },
     "danshipper": {
       "en": "went on @gregisenberg's pod to talk about Skydive",
-      "zh": "继续在@gregisenberg 的播客中谈论跳伞"
+      "zh": ""
     },
     "sama": {
       "en": "Come for the math updates, stay for Dan's adjective choices",
-      "zh": "来观看数学更新，留下来看看丹的形容词选择"
+      "zh": ""
     },
     "claudeai": {
       "en": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building.",
-      "zh": "Max 用户现在可以在受支持的地区申请 Claude 用户名和个人资料。分享您制作的工件并查看其他人正在构建的内容。"
+      "zh": ""
     }
   },
   "podcasts": {
     "Latent Space": {
       "en": "Hey everyone, we're back from NeurIPS, and it was a whole whirlwind of discussing all the top research of the year.\n\nYou've-- many of you tuned in to our AlphaHive, uh, Top one hundred Papers episode, and thanks for all the positive feedback.\n\nOne of the big takeaways is something I'm showing on screen now, that people are taking away that Harbor is the de facto standard for agent evals.\n\nThis is for someone who doesn't work for Harbor, and you know if you've been listening to the pod for a whil...",
-      "zh": "大家好，我们从 NeurIPS 回来了，这是一场讨论今年所有顶级研究的旋风。\n\n你们中的许多人都收看了我们的 AlphaHive，嗯，百篇论文剧集，感谢所有积极的反馈。\n\n最重要的收获之一是我现在在屏幕上展示的内容，人们认为 Harbor 是代理评估的事实上的标准。\n\n这是为那些不在 Harbor 工作的人准备的，如果你已经听过这个 Pod 有一段时间了，你就知道了",
+      "zh": "",
       "takeaway_en": "",
       "takeaway_zh": ""
     }
