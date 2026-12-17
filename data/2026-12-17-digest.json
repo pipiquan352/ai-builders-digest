@@ -1,0 +1,64 @@
+{
+  "x": {
+    "swyx": {
+      "en": "just caught one of the weird bot accounts on our youtube leaking their prompt\n\nwhy do people do this?",
+      "zh": ""
+    },
+    "joshwoodward": {
+      "en": "🎉 Now rolling out: Immersive Audio Overviews in Notebook\n\nOur biggest upgrade yet to our original podcast format:\n\n- add music and sound effects\n- add up to 10 hosts\n- define their roles (co-anchors, host+guest, etc)\n\nThis is now available to Pro and Ultra users on mobile & web and rolling out to Free users over the coming weeks. \n\nTry it out and let us know what you think!",
+      "zh": ""
+    },
+    "bcherny": {
+      "en": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "Last year during holiday break we had a Claude Code moment where people realized how great it was and adoption massively took off. \n\nThis year I think all the labs - OpenAI, Anthropic, Google, and maybe Meta? - are racing to have a similar moment.\n\nSo I don't think the shipping is slowly down anytime soon.",
+      "zh": ""
+    },
+    "realmadhuguru": {
+      "en": "kabhi muse-y kabhi gham",
+      "zh": ""
+    },
+    "trq212": {
+      "en": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes\n\nyou can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc\n\nit doesn't have to be slop, bring your own sketches, mocap footage, psd files, video clips, beats, and build on them, you can use your own tools and the agents will work with them\n\ncodex will enable people to make truly original art faster and better",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open.\n\nWe’ve been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace.\n\nWelcome to Replit!",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "I feel privileged to announce that Mark Mildenberger is joining Vercel as Chief Legal Officer.\n\nAs former Chief Counsel at AWS, he saw quarterly revenue grow from under $1B to $46B over 14 years.\n\nExcited to build the next chapter of Vercel together",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "Current model meta IMO\n\nAstra 6.3 CEO and science researcher \nGemini Neon software engineer\nOpus 5.5 curdmudgeon engineering manager and adversarial neckbeard",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "Wire sent, Series A closed, thrilled to back some exceptional humans - perfect end to this year. \n\nExpect to hear about their work in the upcoming year.. or maybe not since they largely crush in silence 🫡",
+      "zh": ""
+    },
+    "danshipper": {
+      "en": "VIBE SHIFT:\n\nWhen Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. \n\nbut Astra 6.3 in Persistent mode is starting to melt our cold hearts. you can do genuinely new things with it, and it's starting to feel weird not  being able to say \"go work on this for 6 hours\"",
+      "zh": ""
+    },
+    "adityaag": {
+      "en": "I keep hearing about teams building 10x faster with AI.\n\nYet so many of the smartest people I meet are building versions of the same idea.\n\nI’m much more interested in what you’re willing to attempt today that you wouldn’t have touched two years ago.\n\nThis is a big part of why we've refocused @spc exclusively on people working on frontier technologies and markets.\n\nWe’ll miss some extraordinary businesses built in the coming wave of AI adoption. I’m comfortable with that. I think this is a unique moment in technology and we want to commit our time and resources to the people who will fundamentally change what’s possible over the next decade.\n\nThis sort of frontier work often looks a little weird (or risky) at first.\n\nOne of @banburismus_ early demos at @GoodfireAI involved turning up a feature inside Llama 3.3 to make it talk like a pirate.\n\nBeneath that seemingly silly experiment was a profound insight. We could understand and directly manipulate the internal workings of AI models. This week, Goodfire announced a $200M raise to pursue that vision.\n\nIt’s easy to recognize ambition in hindsight. It’s much harder to believe it when all you’ve seen is a model talking like a pirate.\n\nBut if we believe this is a moment for founders to take big risks, we should be willing to take them too.\n\nThis is why we’re rethinking two things about what it takes to pursue frontier work:\n\n1/ The environment.\n\nWe’ve deliberately brought more researchers, scientists, roboticists, and open-source contributors into SPC. Many don’t think of themselves as founders. Some of the most interesting companies we’ve backed started precisely this way.\n\nThere’s something incredibly powerful about spending your days surrounded by people whose ambitions force you to reconsider your own.\n\nAmbition is infectious.\n\n2/ The resources.\n\nWe raised $575M to back people from their first experiment through scale. We’re developing more flexible ways to fund exploration and share technical risk with founders.\n\nWe’re also bringing compute online, starting with $500K in credits and expanding to dedicated clusters for our companies in 2027.\n\nWe'll have more to announce soon on both the environment and resources at SPC.",
+      "zh": ""
+    },
+    "claudeai": {
+      "en": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.\n\nWe've also added new redlining capabilities in Word, and faster deck building in PowerPoint.\n\nRead more:",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "One protein, seven hundred amino acids. That's the tweet. Like, you find the right seven hundred letters, it's like, you know, seven words to make someone fall in love, right? Like it's- [laughs]...\n\nseven hundred letters to, to cure every brain disease. That's why we're doing this. Our bread-and-butter experiment is if you test these one at a time, good luck.\n\nBut what we do is we do an experiment where we inject a mixture, like hundreds of thousands of these. Mm-hmm. They all do their thing in...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}

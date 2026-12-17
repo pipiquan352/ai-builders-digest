@@ -1,0 +1,433 @@
+{
+  "generatedAt": "2026-12-17T18:50:29.097Z",
+  "x": [
+    {
+      "source": "x",
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "tweets": [
+        {
+          "id": "2133250191809712613",
+          "text": "just caught one of the weird bot accounts on our youtube leaking their prompt\n\nwhy do people do this? https://t.co/6Kr97NXVmK",
+          "createdAt": "2026-12-16T17:17:34.000Z",
+          "url": "https://x.com/swyx/status/2133250191809712613",
+          "likes": 112,
+          "retweets": 1,
+          "replies": 87,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "tweets": [
+        {
+          "id": "2133435077417943283",
+          "text": "Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much. Less than 24 hrs later, your wish is delivered! Enjoy! https://t.co/ijNA16ptBA",
+          "createdAt": "2026-12-17T05:32:14.000Z",
+          "url": "https://x.com/joshwoodward/status/2133435077417943283",
+          "likes": 272,
+          "retweets": 11,
+          "replies": 56,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2133398421965017184",
+          "text": "Yay! https://t.co/PnSP4zGU1y",
+          "createdAt": "2026-12-17T03:06:35.000Z",
+          "url": "https://x.com/joshwoodward/status/2133398421965017184",
+          "likes": 141,
+          "retweets": 1,
+          "replies": 16,
+          "isQuote": true,
+          "quotedTweetId": "2133307013937479754"
+        },
+        {
+          "id": "2133262953063534669",
+          "text": "🎉 Now rolling out: Immersive Audio Overviews in Notebook\n\nOur biggest upgrade yet to our original podcast format:\n\n- add music and sound effects\n- add up to 10 hosts\n- define their roles (co-anchors, host+guest, etc)\n\nThis is now available to Pro and Ultra users on mobile & web and rolling out to Free users over the coming weeks. \n\nTry it out and let us know what you think!",
+          "createdAt": "2026-12-16T18:08:16.000Z",
+          "url": "https://x.com/joshwoodward/status/2133262953063534669",
+          "likes": 464,
+          "retweets": 43,
+          "replies": 26,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "bio": "Claude @anthropicai",
+      "tweets": [
+        {
+          "id": "2133392876956704898",
+          "text": "Another possible name for this: tech deflation",
+          "createdAt": "2026-12-17T02:44:33.000Z",
+          "url": "https://x.com/bcherny/status/2133392876956704898",
+          "likes": 256,
+          "retweets": 5,
+          "replies": 24,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2133385146942529738",
+          "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+          "createdAt": "2026-12-17T02:13:50.000Z",
+          "url": "https://x.com/bcherny/status/2133385146942529738",
+          "likes": 5204,
+          "retweets": 290,
+          "replies": 383,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "tweets": [
+        {
+          "id": "2133382542690857284",
+          "text": "Last year during holiday break we had a Claude Code moment where people realized how great it was and adoption massively took off. \n\nThis year I think all the labs - OpenAI, Anthropic, Google, and maybe Meta? - are racing to have a similar moment.\n\nSo I don't think the shipping is slowly down anytime soon.",
+          "createdAt": "2026-12-17T02:03:29.000Z",
+          "url": "https://x.com/petergyang/status/2133382542690857284",
+          "likes": 75,
+          "retweets": 2,
+          "replies": 36,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
+      "tweets": [
+        {
+          "id": "2133238866358485022",
+          "text": "kabhi muse-y kabhi gham https://t.co/sKm6fX0Bes",
+          "createdAt": "2026-12-16T16:32:34.000Z",
+          "url": "https://x.com/realmadhuguru/status/2133238866358485022",
+          "likes": 24,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": true,
+          "quotedTweetId": "2133057298092486758"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "2133367730829152601",
+          "text": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes\n\nyou can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc\n\nit doesn't have to be slop, bring your own sketches, mocap footage, psd files, video clips, beats, and build on them, you can use your own tools and the agents will work with them\n\ncodex will enable people to make truly original art faster and better",
+          "createdAt": "2026-12-17T01:04:37.000Z",
+          "url": "https://x.com/trq212/status/2133367730829152601",
+          "likes": 1683,
+          "retweets": 80,
+          "replies": 231,
+          "isQuote": true,
+          "quotedTweetId": "2133000468104413515"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "tweets": [
+        {
+          "id": "2133349175890940399",
+          "text": "Code Reviews! https://t.co/oThJthMLUB",
+          "createdAt": "2026-12-16T23:50:53.000Z",
+          "url": "https://x.com/amasad/status/2133349175890940399",
+          "likes": 70,
+          "retweets": 4,
+          "replies": 32,
+          "isQuote": true,
+          "quotedTweetId": "2133343812269244461"
+        },
+        {
+          "id": "2133238550019653859",
+          "text": "I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open.\n\nWe’ve been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace.\n\nWelcome to Replit!",
+          "createdAt": "2026-12-16T16:31:18.000Z",
+          "url": "https://x.com/amasad/status/2133238550019653859",
+          "likes": 178,
+          "retweets": 16,
+          "replies": 51,
+          "isQuote": true,
+          "quotedTweetId": "2133232238393503949"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "tweets": [
+        {
+          "id": "2133355992280887723",
+          "text": "I feel privileged to announce that Mark Mildenberger is joining Vercel as Chief Legal Officer.\n\nAs former Chief Counsel at AWS, he saw quarterly revenue grow from under $1B to $46B over 14 years.\n\nExcited to build the next chapter of Vercel together\nhttps://t.co/Ls52XWNwcL",
+          "createdAt": "2026-12-17T00:17:59.000Z",
+          "url": "https://x.com/rauchg/status/2133355992280887723",
+          "likes": 274,
+          "retweets": 8,
+          "replies": 11,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2133315860152631532",
+          "text": "We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility https://t.co/evoFtsmxjX",
+          "createdAt": "2026-12-16T21:38:30.000Z",
+          "url": "https://x.com/rauchg/status/2133315860152631532",
+          "likes": 174,
+          "retweets": 4,
+          "replies": 37,
+          "isQuote": true,
+          "quotedTweetId": "2133313310997033451"
+        },
+        {
+          "id": "2133314906212745528",
+          "text": "Making the fastest deployment infrastructure in the world pushes us to improve the entire stack. Here's our writeup on diagnosing, patching and contributing a fix to the Linux kernel https://t.co/QczapET6jV",
+          "createdAt": "2026-12-16T21:34:43.000Z",
+          "url": "https://x.com/rauchg/status/2133314906212745528",
+          "likes": 178,
+          "retweets": 5,
+          "replies": 31,
+          "isQuote": true,
+          "quotedTweetId": "2133257419845431649"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "tweets": [
+        {
+          "id": "2133403410716312054",
+          "text": "Current model meta IMO\n\nAstra 6.3 CEO and science researcher \nGemini Neon software engineer\nOpus 5.5 curdmudgeon engineering manager and adversarial neckbeard",
+          "createdAt": "2026-12-17T03:26:24.000Z",
+          "url": "https://x.com/garrytan/status/2133403410716312054",
+          "likes": 868,
+          "retweets": 27,
+          "replies": 118,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2133334907284070621",
+          "text": "Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. \n\nSome days I literally feel like I'm building the computer in Her. This is one of those days. https://t.co/PvZH3KBAPd",
+          "createdAt": "2026-12-16T22:54:11.000Z",
+          "url": "https://x.com/garrytan/status/2133334907284070621",
+          "likes": 298,
+          "retweets": 8,
+          "replies": 63,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2133234439698416061",
+          "text": "AGI is already having an incredible impact on all fields not just software. \n\nLook at the strides in history by @ResObscura https://t.co/gLSyYolzWu",
+          "createdAt": "2026-12-16T16:14:58.000Z",
+          "url": "https://x.com/garrytan/status/2133234439698416061",
+          "likes": 95,
+          "retweets": 6,
+          "replies": 27,
+          "isQuote": true,
+          "quotedTweetId": "2133204927363330327"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "tweets": [
+        {
+          "id": "2133348631482859976",
+          "text": "Wire sent, Series A closed, thrilled to back some exceptional humans - perfect end to this year. \n\nExpect to hear about their work in the upcoming year.. or maybe not since they largely crush in silence 🫡 https://t.co/aQX0MLxNIi",
+          "createdAt": "2026-12-16T23:48:44.000Z",
+          "url": "https://x.com/nikunj/status/2133348631482859976",
+          "likes": 75,
+          "retweets": 0,
+          "replies": 7,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "tweets": [
+        {
+          "id": "2133336731294253358",
+          "text": "all this and much more in today's @every: https://t.co/kxIiiE3rDj",
+          "createdAt": "2026-12-16T23:01:26.000Z",
+          "url": "https://x.com/danshipper/status/2133336731294253358",
+          "likes": 2,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2133336668480421945",
+          "text": "VIBE SHIFT:\n\nWhen Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. \n\nbut Astra 6.3 in Persistent mode is starting to melt our cold hearts. you can do genuinely new things with it, and it's starting to feel weird not  being able to say \"go work on this for 6 hours\"",
+          "createdAt": "2026-12-16T23:01:11.000Z",
+          "url": "https://x.com/danshipper/status/2133336668480421945",
+          "likes": 348,
+          "retweets": 13,
+          "replies": 42,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2133331879571210580",
+          "text": "lfg https://t.co/DZGm4r8OIb",
+          "createdAt": "2026-12-16T22:42:10.000Z",
+          "url": "https://x.com/danshipper/status/2133331879571210580",
+          "likes": 7,
+          "retweets": 0,
+          "replies": 1,
+          "isQuote": true,
+          "quotedTweetId": "2133204927363330327"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "tweets": [
+        {
+          "id": "2133263629969715230",
+          "text": "If you’re working on something most of your friends think is impossible, come find your people at @spc.\n\nWe want to fund your exploration.\n\nGet in touch by January 10th to join us early in the new year.\n\nhttps://t.co/xWaXyqCFGR",
+          "createdAt": "2026-12-16T18:10:58.000Z",
+          "url": "https://x.com/adityaag/status/2133263629969715230",
+          "likes": 28,
+          "retweets": 4,
+          "replies": 1,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2133263628061049275",
+          "text": "I keep hearing about teams building 10x faster with AI.\n\nYet so many of the smartest people I meet are building versions of the same idea.\n\nI’m much more interested in what you’re willing to attempt today that you wouldn’t have touched two years ago.\n\nThis is a big part of why we've refocused @spc exclusively on people working on frontier technologies and markets.\n\nWe’ll miss some extraordinary businesses built in the coming wave of AI adoption. I’m comfortable with that. I think this is a unique moment in technology and we want to commit our time and resources to the people who will fundamentally change what’s possible over the next decade.\n\nThis sort of frontier work often looks a little weird (or risky) at first.\n\nOne of @banburismus_ early demos at @GoodfireAI involved turning up a feature inside Llama 3.3 to make it talk like a pirate.\n\nBeneath that seemingly silly experiment was a profound insight. We could understand and directly manipulate the internal workings of AI models. This week, Goodfire announced a $200M raise to pursue that vision.\n\nIt’s easy to recognize ambition in hindsight. It’s much harder to believe it when all you’ve seen is a model talking like a pirate.\n\nBut if we believe this is a moment for founders to take big risks, we should be willing to take them too.\n\nThis is why we’re rethinking two things about what it takes to pursue frontier work:\n\n1/ The environment.\n\nWe’ve deliberately brought more researchers, scientists, roboticists, and open-source contributors into SPC. Many don’t think of themselves as founders. Some of the most interesting companies we’ve backed started precisely this way.\n\nThere’s something incredibly powerful about spending your days surrounded by people whose ambitions force you to reconsider your own.\n\nAmbition is infectious.\n\n2/ The resources.\n\nWe raised $575M to back people from their first experiment through scale. We’re developing more flexible ways to fund exploration and share technical risk with founders.\n\nWe’re also bringing compute online, starting with $500K in credits and expanding to dedicated clusters for our companies in 2027.\n\nWe'll have more to announce soon on both the environment and resources at SPC.",
+          "createdAt": "2026-12-16T18:10:57.000Z",
+          "url": "https://x.com/adityaag/status/2133263628061049275",
+          "likes": 162,
+          "retweets": 17,
+          "replies": 13,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "tweets": [
+        {
+          "id": "2133338224638742597",
+          "text": "(And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)",
+          "createdAt": "2026-12-16T23:07:22.000Z",
+          "url": "https://x.com/sama/status/2133338224638742597",
+          "likes": 1318,
+          "retweets": 34,
+          "replies": 106,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2133338112294302061",
+          "text": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
+          "createdAt": "2026-12-16T23:06:56.000Z",
+          "url": "https://x.com/sama/status/2133338112294302061",
+          "likes": 13592,
+          "retweets": 479,
+          "replies": 1116,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2133329653511401622",
+          "text": "https://t.co/TS2shBlIne https://t.co/3OnD1EVRQe",
+          "createdAt": "2026-12-16T22:33:19.000Z",
+          "url": "https://x.com/sama/status/2133329653511401622",
+          "likes": 15141,
+          "retweets": 524,
+          "replies": 957,
+          "isQuote": true,
+          "quotedTweetId": "2132967420977619030"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "tweets": [
+        {
+          "id": "2133299265791316265",
+          "text": "Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world’s top oncologists, plus 24/7 nursing support.\n\nFounder and CEO Simone Korsgaard Jensen on building it with Claude. https://t.co/Lz9dQJYUGR",
+          "createdAt": "2026-12-16T20:32:34.000Z",
+          "url": "https://x.com/claudeai/status/2133299265791316265",
+          "likes": 3419,
+          "retweets": 262,
+          "replies": 161,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2133249367868092649",
+          "text": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.\n\nWe've also added new redlining capabilities in Word, and faster deck building in PowerPoint.\n\nRead more: https://t.co/999PMASk8V https://t.co/ImLAd00tmA",
+          "createdAt": "2026-12-16T17:14:17.000Z",
+          "url": "https://x.com/claudeai/status/2133249367868092649",
+          "likes": 8409,
+          "retweets": 474,
+          "replies": 448,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-17T02:22:56.000Z"
+    }
+  ]
+}
