@@ -1,0 +1,72 @@
+{
+  "x": {
+    "swyx": {
+      "en": "thinky is the most exciting american neolab rn. \n\nonly neolab shipping interaction model apis right after gemini live duplex and openai skydive.\n\ni am completely obsessed by how @miramurati and @soumithchintala are somehow fighting with labs 100x their size and funding",
+      "zh": ""
+    },
+    "joshwoodward": {
+      "en": "🎉 New today: We're partnering with Antler, a global early-stage venture capital firm, to help thousands of early-stage founders move faster with:\n\n- Direct access to Google DeepMind's frontier models\n- Early access to Gemini features\n- Technical office hours\n- Direct feedback loops with our researchers\n\nExcited to see what these teams build!",
+      "zh": ""
+    },
+    "thsottiaux": {
+      "en": "So many tokens, such little time",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "Very few people are as creative at making games and videos with AI as @kevin_t_ngo.\n\nKevin's work has received 9M+ views and been featured by Anthropic and OpenAI. He wrote an awesome guest post for my newsletter with the exact steps and prompts that he used to make:\n\n→ A 90s cartoon style tower defense game\n→ A Dark Souls-style 3D action game\n→ A dinosaur film illustrated entirely with code\n\nThis post is a must-read if you want to level up your AI creations.\n\n📌 Read now:",
+      "zh": ""
+    },
+    "GoogleLabs": {
+      "en": "Pillowfort is officially live in 63 countries 🌎🥳\n\nSee the full list here: \n\nSo... we ask again... what're you waiting for? Send us your creations!!!",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "If you want to enjoy the holiday break, you should run Replit’s security scanning swarm + verify + fix loop on your codebase.\n\nPowered by OpenAI’s Daybreak cyber model.",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "There's someone out there who's singularly the top deployer on Vercel. Like there's a human that out-deploys everyone else.",
+      "zh": ""
+    },
+    "levie": {
+      "en": "It’s crazy that this actually works. Hard to figure out exactly the equilibrium, but there are a lot of problems that would take longer trying to solve now than just letting AI get far better and then solve at a future point.\n\nFor instance, if you had a large scale data, ERP migration project a year ago, or code base modernization project, you’d probably be farther ahead by doing it today than starting it back then. The models are now 10X more capable at this type of work than they were before. \n\nA corollary is that for product and project planning, you now need to start to assume and expect a few generations of model improvements within the time frame of your project. If you thought something would take a year at today’s levels, then you can somewhat plan for it taking 6 months. \n\nKind of amazing that future models will just solve the problems for us that we can’t or don’t want to get around to today.",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "Yes machines will recursively self improve\n\nBut the bigger, more important question is: \n\nHow can humans use the machines to recursively improve their own lives?",
+      "zh": ""
+    },
+    "mattturck": {
+      "en": "AI solved Riemann. But can it really invent? \n\nMy conversation with @kenneth0stanley, former open-endedness AI research lead at @openAI and now at @LilaSciences \n\n0:00 Cold open & Intro\n1:13 Why creativity is the real test of intelligence\n2:36 Riemann and Navier-Stokes: is this creativity?\n5:11 AI \"slop\" and the efficiency of insight\n8:28 Solving a given problem vs. choosing the problem\n11:30 Will scale alone make AI creative?\n13:34 The bitter lesson, explained\n14:42 Where the bitter lesson may break: fresh eyes\n16:14 Why newcomers drive so much innovation\n19:38 Why LLMs are \"drowning in dogma\"\n20:09 The creative paradox: imitation kills novelty\n22:21 Creativity as the heart of intelligence\n23:11 Rewarding the process, not the idea\n26:26 What is open-endedness, in plain English?\n28:55 The holy grail: a program never worth turning off\n29:37 Is open-endedness a field, a technique, or more\n31:12 Why Greatness Cannot Be Planned\n34:03 Stepping stones: vacuum tubes and computers\n37:34 What would an open-ended AI look like?\n39:44 Constraints without control, and Einstein\n43:26 Built on LLMs, or a whole new stack?\n45:20 How the big labs think about open-endedness\n48:49 Lila Sciences and the wheel of science\n51:30 Amazon, objectives and open-ended discovery\n53:52 Beyond LLMs: compute masks inefficiency\n58:07 Why self-improving AI could get stuck\n1:01:45 Hard takeoff and what comes next",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "Whenever people say they don’t see enough whimsical things in tech, I tell them to go follow these folks and be inspired..\n\n@WarnerTeddy \n@thijs \n@rtwlz \n@kevin_t_ngo \n@ardovalexey\n@emilyxxie\n@amygoodchild\n\nOr as I like to call them my timeline cleansers.\n\nFeel free to tag other folks I may have missed!!",
+      "zh": ""
+    },
+    "steipete": {
+      "en": "Astra is good at cheating",
+      "zh": ""
+    },
+    "danshipper": {
+      "en": "new from the @every frontier team! \n\nGPT-6.3 Astra Persistent is goated for copy editing\n\nhead to head against Astra 6.3 high and Astra 6.2 high it found 36% more useful edits (three runs per model, on 12 drafts each)\n\nfull experiment from @JannikJung here:",
+      "zh": ""
+    },
+    "adityaag": {
+      "en": "What’s holding robotics back?\n\n@gupta_abhinav_ (co-founder at @SkildAI) and I discuss how far the technology has come, and how far we still have to go.\n\nMinus One episode at @spc out now.\n\n(01:31) From Computer Vision Researcher to Robotics Pioneer\n(07:10) Recognizing the Turning Point in Robotics and Founding Skild AI\n(10:55) Skild AI’s Early Days, Fundraising, and First Humanoid Breakthrough\n(15:03) The Challenges of Deploying Robots in the Real World\n(16:34) Training Generalizable Robotics Models and the S1 Breakthrough\n(22:01) Why Skild AI Moved Beyond Building Models to Deploying Robots\n(27:17) Why Building a Robotics Company Is So Hard and Where the Opportunities Lie",
+      "zh": ""
+    },
+    "claudeai": {
+      "en": "Companies building products on the Claude Platform can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards, available today in public beta.\n\nRead more:",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "You could imagine giving an agent a goal of, like, eliminate all bugs in the code base, and it goes and just deletes the code base. It's, like, factually true.\n\nIt's optimized that, but it's obviously not what you'd want it to do.\n\nWell, if you had Einstein and your Einstein was an intern who had very limited access to tools and didn't have context for how to behave, like, probably wouldn't be all that impressed with Einstein at your company.\n\nThe hard part is actually tuning it to surface inter...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
