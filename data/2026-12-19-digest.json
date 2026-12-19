@@ -1,0 +1,56 @@
+{
+  "x": {
+    "swyx": {
+      "en": "My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then biggest-ever bull case thesis for why $TEAM was one of the most enduring SaaS businesses of all time, with an unstoppable revenue engine at $300m and growing.\n\nNow with $7.8B ARR in sight, their AI story is both new and surprisingly timeless — Context is king, Collaboration is still the solution, Teamwork (between humans and agents) is how we orchestrate, plan, and deliver the most important work of our lives. \n\none of my favorite learnings is how deeply they are dogfooding the entire AI native engineering process internally —* @eduardo_sonnino built a Story Factory that runs all of Atlassian's content creation, including a COMPLETE VIBE CLONE of @loom just for presentation purposes (because you can just do that now)\n\nThe problems are the same, but the solutions are new: @Jira now connects specs and team decisions to Claude Code/Codex/Cursor and tracks every session and loop, Teamwork Graph helps pull in context for 44% better quality with 48% fewer tokens, Rovo agents turn all that context into search and chat available on every surface.\n\nI'm honored to finally have @mcannonbrookes on the pod and to have him cosign @dexhorthy's No AI Slop manifesto for a better approach to AI Engineering, software quality, and teamwork between humans and agents!\n\n*yes, that's a human written emdash, screw the haters, i used it before it was slop and i will use it in defiance... with disclaimers",
+      "zh": ""
+    },
+    "joshwoodward": {
+      "en": "🎉 New in Gemini: Gemini Helium\n\nWe love how fast and accurate this model is on multi-step and multi-turn tasks. Enjoy!",
+      "zh": ""
+    },
+    "thsottiaux": {
+      "en": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "I am very optimistic about AI but job displacement is going to be very real in 2027 around the world. \n\nThe reality is that most white collar work at most companies AI can handle end to end or maybe you need 1/10th of the headcount to handle.\n\nLong term I hope it'll let us all have more fulfilling jobs. Short term there's going to be pain unfortunately.",
+      "zh": ""
+    },
+    "trq212": {
+      "en": "over the holidays I’ll try and do a livestream with some cracked game design friends like @OdyLUNCHBOY (one of the creators of TFT)",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "GPT2 could come up with more convincing AGI takeover scenarios.",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "The legendary $5 Vercel plan of the prophecy is here. Enjoy! 🎅",
+      "zh": ""
+    },
+    "mattturck": {
+      "en": "Breaking: entire venture capital industry at risk",
+      "zh": ""
+    },
+    "danshipper": {
+      "en": "a few of my predictions for AI in 2027",
+      "zh": ""
+    },
+    "adityaag": {
+      "en": "My 10-year old decided to solve P=NP last week (this is not a joke).\n\nThis is obviously insane and silly....but at the same time, kinda awesome?\n\nI found out when I noticed that my browser would keep on opening a new tab called \"P = NP Relay\".\n\nWhen I harassed him about it, he said that he needed to access \"all the accounts he could\".\n\nHis motivation? If that \"Anthropic dude\" could solve the Riemann Hypothesis (which his math teacher had told him about), then why couldn't he also solve a big problem? \n\nThis is exactly what I wish for my children: to realize that these AI systems can work with you to expand your ambition. You can do so much more. You are not limited.\n\nAll of us will face a profound choice in the coming years. Either revel in the glory of what is possible or be angry about what is taken away.\n\nAs always, the children already know the right path.",
+      "zh": ""
+    },
+    "claudeai": {
+      "en": "EINDER is Boris Acket’s ongoing series about the pull between control and surrender. For this edition, Boris used Claude Code to build a 3D simulation, so he could sketch how the fabric might move before it was ever hung.",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "Our line is that individuals have never achieved anything, teams achieved everything.\n\nWe showed the early Macintosh, uh, pictures of Steve Jobs, you know, but we blacked out Steve Jobs, and you saw all the other people behind him that made the Macintosh. We have a massive graph.\n\nWe're now north of two hundred and fifty billion objects and connections. You know, I spoke to a customer early this morning. They were just past a hundred million objects and connections in their Teamwork graph.\n\nWe h...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
