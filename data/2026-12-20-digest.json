@@ -1,0 +1,64 @@
+{
+  "x": {
+    "swyx": {
+      "en": "thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song. \n\nbeen roughly 1 year since i joined BOW and it’s the best thing i’ve done since moving back to SF. if you sing or play (especially brass, woodwinds), please dm, we are recruiting for 2027. shows every 6 months",
+      "zh": ""
+    },
+    "thsottiaux": {
+      "en": "Back to 100%. What will you do this weekend?",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "lol it's the age of invention 😂",
+      "zh": ""
+    },
+    "thenanyu": {
+      "en": "We are gonna reinvent remote work from first principles",
+      "zh": ""
+    },
+    "trq212": {
+      "en": "streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect\n\nI think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "Reading between the lines it seems like AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry.\n\nWhich is exciting, even if it’s gate-kept for now.",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month.\n\nTell me what you want to ship ↓",
+      "zh": ""
+    },
+    "levie": {
+      "en": "The market is for sure under-appreciating how much talent will be necessary to go enable agents in enterprises. \n\nThe diffusion of agents into real workflows beyond coding won’t be able to happen without highly technical folks out there that are super AI-pilled and have an ability to drive change in organizations. \n\nAlmost every enterprise right now is constrained in some form in how they can keep up with AI, adopt the latest best practices, reengineer their workflows with AI, implement and maintain evals, let alone consider adding agent swarms, deal with cyber issues, post train models, and on and on. \n\nThis comes up in nearly every enterprise conversation I have. Companies of all sizes are going to need a ton of support to go and drive this change in general. You have to understand the tech, where it’s going, how to implement it, and understand the processes and change management necessary to get it adopted.\n\nGenerationally opportunity right now for those starting companies to do this, and for the folks getting trained up on being able to do this work. Definitely the era of the FDE right now.",
+      "zh": ""
+    },
+    "ryolu_": {
+      "en": "you can now walk into my screensaver\n\n日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps\n\nall in your browser\nmade with gpt-6.3 astra",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "Imagine how awesome the world could be if founders and scientists could have Model 7",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "\"What are you so afraid of?\"\n\nI had originally joined the @CommunionIndia to spend some time with @vijayshekhar. But in his classic fashion, he thrust me on stage and rapid fire asked me a lot of heavy hitting questions primarily on AI, India's role, and how does one prepare for 2027. \n\nThere were two main threads to unspool in this discussion:\n\n1) A lot of fear of what AI will do and how do we take part of it: Time and again, the question kept coming up, how do we use AI? And time and again when I would probe if people have spent time with ChatGPT/Claude, they said they use it sparingly. There is so much fear in actually trying AI or asking AI itself to help you figure AI out. \n\nPart of it is ego, part of it is agency. But there's no better way to learn it then to use it a lot, and then asking it to keep going deeper. If you want to automate something, ask it. If you want an output to be better, show it. Stop treating it like a copilot and more as a supervisor. And keep pushing it to a point that its proactive. And leave your ego aside and stop being so afraid of it!!\n\n2) Parenting in the age of AI: Over lunch, I was prepared for a lot of questions for how to bring AI to the workplace. But instead, I was surprisingly asked about how does one prepare their kids. The audience was filled with parents who have kids from teenagers -> toddlers. Is college worth it? What should they learn? A budding senior (12th grade) came and asked what should see use AI for. \n\nI didn't have a lot of answers (since I only have kids <5), besides teaching them to love to learn and be curious. Might be a cop out, but I think that'll be the only thing left. And, then sit with the kids and learn things together. One parent had a great dinner ritual where they had to teach the family something and list the “questions” they asked ChatGPT that day. \n\nThe curious kids are doing incredible things with AI and will be alright. Just have them lean into their curiosity, increase their ambition and watch them fly. \n\nThanks @SandeepMall & crew for having me. It was fun to spend time with local entrepreneurs!",
+      "zh": ""
+    },
+    "danshipper": {
+      "en": "this makes me quite angry\n\nmorally bankrupt to say we made a thing so powerful only we can be trusted to use it. especially when the same move also cements your commercial position \n\nthe only viable, consistent moral position here is to treat yourself with the same level of suspicion and controls as you do everyone else. or to, for example, allow verified developers to access the technology at the same level you do \n\nif you use the sum total of human knowledge to make a thing, you can’t keep that thing only for yourself and call it moral",
+      "zh": ""
+    },
+    "sama": {
+      "en": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Unsupervised Learning": {
+      "en": "Speaker 1 | 00:00 - 00:25\nThis is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that economies of scale that go to cloud compute would generally favor the hyperscalers and their associates as an anthropic of an AI, just sucking up all the supply in the world. They would, given the chance. NVIDIA wants a healthy, diverse ecosystem of people who can buy their chips. Because they play the five or ten year game as opposed to the one year game, they have explicitly allocated mo...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
