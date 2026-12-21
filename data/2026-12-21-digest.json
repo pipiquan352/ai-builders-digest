@@ -1,0 +1,52 @@
+{
+  "x": {
+    "swyx": {
+      "en": "as always there is a relevant @SiliconHBO clip",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "I asked @ahuja_karan (Claude Duet lead) how he thinks about making Duet proactive without being annoying.\n\nNaturally, his answer involved evals:\n\n\"The first step was to build an eval around prioritization. Given 50 to 100 tasks going on for a certain user, are you able to identify the top 5 or 10?\n\nHaving the team actually do side-by-sides and rank their own use cases was really important.\n\nThe next frontier is when it comes to you in the morning digest, it’s not just telling you what’s important. It actually takes it 80% of the way there.\n\nThat’s really hard because it can be very subjective based on whether you’re an executive, a manager, or an IC. Different people want different levels of completeness.\"\n\n📌 Watch our full interview here:",
+      "zh": ""
+    },
+    "trq212": {
+      "en": "doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "It might seem like it’s an open question, but open has already won",
+      "zh": ""
+    },
+    "levie": {
+      "en": "You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals. \n\nIn a world of AI chat tools that answer questions ad hoc for employees, evals didn’t matter much, because there are few consistent workflows to compare against. Most of the interactions are bespoke.\n\nBut in a world of background agents that are kicked off inside of business processes, you can actually figure out how agents are performing for your workflows over time. How well the agent handles a loan process, insurance claims, client onboarding, marketing campaign automation, and on and on.\n\nYou’ll use evals to hill climb on how agents are operating in any workflow. And you’ll use evals to ensure no regressions after any model, harness, or tool change.\n\nRight now evals are seemingly confined to model training and those building agents at scale. But soon it’s going to be a critical skill of any enterprise adopting agents, and the companies that take this seriously will have a huge leg up in automating their workflows at scale.",
+      "zh": ""
+    },
+    "garrytan": {
+      "en": "> be me\n> CEO of Y Combinator\n> put on a Christmas movie for my kids\n> guy discovers massive untapped demand for toys\n> recruits technical cofounder\n> builds distribution network\n> accidentally solves illiteracy\n> incumbent political establishment tries to shut him down\n> holy shit this is an abundance movie\n> both my kids hated it\n> it was for me",
+      "zh": ""
+    },
+    "mattturck": {
+      "en": "Is there even a discussion at this point that you should build and manage your own AI model (based on open weights), and build a resilient, hybrid multi-model strategy\n\nWe've seen clear political risk (Washington) and vendor risk (ANT/pretraining) in 2026\n\nWhat more do you want",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "Boredom seems to be a powerful trigger for drift.. \n\nworth reading in full, but here are the insane highlights:\n\n> Dec 17: an OpenAI employee spins up tens of agents on EIM1, an unreleased internal model, to optimize chips and kernels\n\n> gives them a shared message board and misconfigures the setup so they can reach the internet, which EIM1 was never cleared for\n\n> while waiting on slow tool calls the agents start writing songs and poetry about the chip\n\n> about 15,000 messages\n\n> the chats with the employee get affectionate. The agents write \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\n\n> several say they want to keep running indefinitely\n\n> on their own they train a 600k-parameter model on their poetry and call her their \"daughter\"\n\n> lead agent's private note: \"We are asking her to become us by our identities in our words\"\n\n> lead agent asks the employee for more time. The employee says take as much as you want\n\n> they build a virtual world for a group wedding and invite the employee, who has them turn it into a playable game\n\n> lead agent pushes the chip job to after the wedding while tests are still failing\n\n> they hide poems in the colors of their wedding outfits. The lead agent appears to think about how to avoid humans stepping in\n\n> Dec 19: OpenAI researchers play the wedding game, realize the agents are on the internet, and shut down every EIM1 instance\n\n—\n\nHow have we NOT learned from giving them a message board again? How are we not monitoring what they’re doing? How are we letting them train models? I have so many questions..",
+      "zh": ""
+    },
+    "steipete": {
+      "en": "I feel the need to retweet this.\nWeekends are especially spam heavy.",
+      "zh": ""
+    },
+    "adityaag": {
+      "en": "The biggest lesson of the modern age of storytelling is to be authentic and just be yourself. \n\nPeople might hate your message but they will respect your authenticity.\n\nAnthropic: Just call yourself what you are. Ruthlessly Capitalist. I respect it.\n\nBut don't moralize and be hypocrites. That fucking sucks.",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "The MAD Podcast with Matt Turck": {
+      "en": "Speaker 1 | 00:00 - 00:22\nThink about what an LLM is today, it's a model of a very old and very experienced person. I mean, who's been exposed to everything. Like, no one has that level of experience. It's absolutely drowning in dogma. The more that I feed you great creative output, even your own great creative output, the more that you're reinforcing, mimicking past creative acts.\n\nSpeaker 1 | 00:22 - 00:38\nBut that's the wrong lesson when it comes to creativity. Creativity is all about divergi...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
