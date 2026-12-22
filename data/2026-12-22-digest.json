@@ -1,0 +1,76 @@
+{
+  "x": {
+    "swyx": {
+      "en": "this is over $1000 per github star and ~$4m per engineer",
+      "zh": "每个 github star 的花费超过 1000 美元，每个工程师的花费约为 400 万美元"
+    },
+    "bcherny": {
+      "en": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break!",
+      "zh": "直到 1 月 3 日，我们为您提供最高 2 倍的 Claude Code 使用次数。在休息期间使用 Opus 5.6 和 Sonnet 5.6 构建一些有趣的东西！"
+    },
+    "thsottiaux": {
+      "en": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red.",
+      "zh": "对于网络防御者来说是重要的一天。我们正在为 Daybreak Blue & Red 带来新的前沿功能。"
+    },
+    "petergyang": {
+      "en": "Here are my favorite AI models for each use case and why I made my picks:\n\n→ Opus 5.6 is my favorite coder and it's also great at writing, long-running tasks, and more. But I think its personality can come off a little judgmental, and it'll sometimes flat out refuse to do certain tasks.\n\n→ Astra-6.3 is still the best at 3D, motion graphics, and computer use because it has built-in video and audio understanding, which makes a huge difference. It's also, in my opinion, the best at design because the harness knows to use ChatGPT Images to make something look great.\n\n→ Neon has the best personality and writing abilities and Gemini has always been great at multimodal capabilities. I also really enjoy using Gemini's live voice, although ChatGPT's voice is also great.\n\nIf you forced me to choose, I think Neon is the best model of the year since personality and writing are the most important to me. I still slightly prefer Claude Code and Codex as my harness, but Antigravity is also catching up fast with today's launch of the mobile app.\n\nEither way, we are blessed to enter the holidays with 3 great models!\n\n📌 Watch my full video comparing all 3 models across 9 use cases here:",
+      "zh": "以下是我最喜欢的每个用例的人工智能模型以及我做出选择的原因：\n\n→ Opus 5.6 是我最喜欢的编码器，它也非常适合编写、长时间运行的任务等。但我认为它的个性可能会有点挑剔，有时它会断然拒绝执行某些任务。\n\n→ Astra-6.3 在 3D、动态图形和计算机使用方面仍然是最好的，因为它具有内置的视频和音频理解功能，这产生了巨大的差异。在我看来，它也是最好的设计，因为该线束知道使用 ChatGPT 图像来使某些东西看起来很棒。\n\n→ 霓虹灯具有最好的个性和写作能力，而双子座一直擅长多模式能力。我也非常喜欢使用 Gemini 的实时语音，尽管 ChatGPT 的语音也很棒。\n\n如果非要我选的话，我认为 Neon 是今年最好的模特，因为个性和写作对我来说最重要。我仍然稍微喜欢 Claude Code 和 Codex 作为我的工具，但 Antigravity 也在快速赶上今天推出的移动应用程序。\n\n不管怎样，我们很幸运能带着 3 位出色的模特进入假期！\n\n📌 观看我的完整视频，比较 9 个用例中的所有 3 个模型："
+    },
+    "AmandaAskell": {
+      "en": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've added a form for people to give feedback, so please share your thoughts!",
+      "zh": "我们对克劳德的宪法进行了一些更新。新版本更短，更多地涵盖了自主行为等主题。宪法将继续发展，我们添加了一个供人们提供反馈的表格，所以请分享您的想法！"
+    },
+    "trq212": {
+      "en": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect.\n\nand it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to.\n\nthe solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is\n\nstill, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance",
+      "zh": "这是我经常遇到的问题\n\n过去，前80%很容易，后20%则需要所有的时间，但也给了你所有的回报。高保真度是高意图的证明。\n\n现在，我有了一个想法，我制作了一个模型或原型，代理遵循我的指示，但随后在最后一英里添加了自己的看法，这绝不是我所期望的。\n\n而且很难表明哪些部分是我有意投入的，哪些部分是模型添加的并且我不是特别喜欢。\n\n解决方案当然是与代理一起削减东西，并按照我自己的意图填补空白，但模型和安全带的人体工程学并没有让这变得容易，并且一直有一种感觉，即按原样“直接发货”会更容易\n\n尽管如此，我认为你可以在产品中“嗅出”意图，而这最终就是人们想要的，即使它变得越来越难以一眼看出"
+    },
+    "GoogleLabs": {
+      "en": "Did we say 63? We meant 113 😘\n\n(now we know how *you'll* be spending the holidays...)\n\nSee the full list of available countries here:",
+      "zh": "我们有说63吗？我们的意思是 113 😘\n\n（现在我们知道*您将*如何度过假期......）\n\n请在此处查看可用国家/地区的完整列表："
+    },
+    "amasad": {
+      "en": "Swarms just achieved escape velocity.",
+      "zh": "蜂群刚刚达到逃逸速度。"
+    },
+    "rauchg": {
+      "en": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.",
+      "zh": "漂亮的 3D 生成会让人分心（很快就会成为一种商品）。采用能够最大程度增强您的智力以及拥有和控制它的能力的模型。"
+    },
+    "alexalbert__": {
+      "en": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good",
+      "zh": "完全用代码编写的赛车模拟 Opus 5.6 看起来相当不错"
+    },
+    "levie": {
+      "en": "A big update this year is that coding actually is going to become most things. Not because all things are code today, but because AI will work so much better on code and code-adjacent tasks that they will subsume most other work because of how strong the incentives are to drive automation in them. \n\nAgents have become so good at computer use, tool use, writing their own code to solve problems, or leveraging open source tools to solve tasks that you’re going to see an acceleration of work tied to these areas. \n\nThus, any domain that looks coding shaped will see a faster take off of automation. As a result, the models will get better and better at those types of tasks. And more tools and software will be made to make those domains more capable. \n\nThere will be ecosystems of software that gets built to make all of these functions far more capable with agents, to the point where you may even have an RSI-style improvement rate in the software that agents use over time. \n\nCyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). \n\nAll of these spaces are going to explode in productivity due to their proximity to code. And more and more domains will be accelerated over time as code eats more of the tasks.",
+      "zh": "今年的一个重大更新是，编码实际上将成为大多数事情。并不是因为今天所有的东西都是代码，而是因为人工智能将在代码和与代码相关的任务上工作得更好，以至于它们将包含大多数其他工作，因为推动自动化的激励有多强。 \n\n代理已经变得非常擅长计算机使用、工具使用、编写自己的代码来解决问题，或者利用开源工具来解决任务，您将看到与这些领域相关的工作的加速。 \n\n因此，任何看起来编码成型的领域都将看到自动化的更快起飞。因此，模型在这些类型的任务上会变得越来越好。我们将开发更多工具和软件来增强这些领域的能力。 \n\n将会建立软件生态系统，使代理的所有这些功能变得更加强大，甚至随着时间的推移，您甚至可能在代理使用的软件中获得 RSI 式的改进率。 \n\n网络、科学研究、医疗保健、制造、机器人、游戏、动画、电影、金融和数百个其他领域都是与您处理信息、在工作流程中使用工具（通常不经意地）以及生成新信息（代码、文档、视频等）的速度密切相关的工作领域。 \n\n由于靠近代码，所有这些空间的生产力都将呈爆炸式增长。随着时间的推移，随着代码承担更多任务，越来越多的领域将得到加速。"
+    },
+    "garrytan": {
+      "en": "What if ASI makes millions of flowers bloom instead of only one? \n\nIf you ask me this is not just possible but quite probable assuming we fight for open weights, free market access and competition",
+      "zh": "如果 ASI 能够让数百万朵花绽放，而不是只绽放一朵呢？ \n\n如果你问我，这不仅是可能的，而且假设我们争取开放权重、自由市场准入和竞争，这很有可能"
+    },
+    "steipete": {
+      "en": "taste is out. getting tight up here.",
+      "zh": "味道出来了。这里变得紧张。"
+    },
+    "danshipper": {
+      "en": "Taylor’s Law",
+      "zh": "泰勒定律"
+    },
+    "sama": {
+      "en": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nThe future should be awesome, and broadly distributed.",
+      "zh": "一个非常非常有能力的新模型。\n\n我们希望让人们能够通过前沿人工智能推动世界前进；它现在可以帮助科学发现和多种发明。\n\n我们将利用从该计划中学到的知识来尽可能快速、安全地改进我们为每个人提供的模型。\n\n未来应该是美好的、广泛分布的。"
+    },
+    "claudeai": {
+      "en": "Claude Opus 5.6 and Claude Sonnet 5.6 are available today. What will you make?",
+      "zh": "Claude Opus 5.6 和 Claude Sonnet 5.6 现已上市。你会做什么？"
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "Now we have companies going from zero to two million dollars in ARR during the three months of YC routinely. I don't think a single company ever did that in the entire history, like pre-AI. It was just impossible.\n\nFrom the beginning of this year until now, we've blown past four million lines of code. So we wrote way more code in the last nine months than we wrote in the first twenty years.\n\nI actually think that like pretty soon space may be one of the only places where you even can build a AI ...",
+      "zh": "现在，我们有一些公司在 YC 的三个月内 ARR 通常从零到 200 万美元。我认为在整个历史上没有一家公司像前人工智能时代那样做到过这一点。这是不可能的。\n\n从今年年初到现在，我们已经突破了 400 万行代码。因此，我们在过去九个月中编写的代码比前二十年编写的代码要多得多。\n\n事实上，我认为很快太空可能是唯一可以构建人工智能的地方之一",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
