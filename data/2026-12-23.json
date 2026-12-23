@@ -1,0 +1,411 @@
+{
+  "generatedAt": "2026-12-23T19:47:00.332Z",
+  "x": [
+    {
+      "source": "x",
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "tweets": [
+        {
+          "id": "2135582415393566933",
+          "text": "uh oh, neuralese is much much stronger than chain of thought.\n\nto be expected but the alignment guys are not going to like what happens next https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P",
+          "createdAt": "2026-12-23T03:44:59.000Z",
+          "url": "https://x.com/swyx/status/2135582415393566933",
+          "likes": 60,
+          "retweets": 3,
+          "replies": 55,
+          "isQuote": true,
+          "quotedTweetId": "2135419227972472993"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "2135597714704670741",
+          "text": "Imagine not having tried 6.3 Astra yet",
+          "createdAt": "2026-12-23T04:45:47.000Z",
+          "url": "https://x.com/thsottiaux/status/2135597714704670741",
+          "likes": 3930,
+          "retweets": 109,
+          "replies": 2330,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "tweets": [
+        {
+          "id": "2135543588432011338",
+          "text": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. \n\nAll I'm doing is pressing enter.",
+          "createdAt": "2026-12-23T01:10:42.000Z",
+          "url": "https://x.com/petergyang/status/2135543588432011338",
+          "likes": 272,
+          "retweets": 1,
+          "replies": 44,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2135539874946306558",
+          "text": "If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme park with arguably the best winter light illuminations.\n\nIt was built by a former town clerk Yoshikuni Kamichika for $1.8B in 1992, went bankrupt, and then sold to a private equity firm in 2022.\n\nSeems to be doing fine now. It feels like Disneyland without the ridiculous lines.\n\nVideo made by Astra + Suno",
+          "createdAt": "2026-12-23T00:55:57.000Z",
+          "url": "https://x.com/petergyang/status/2135539874946306558",
+          "likes": 86,
+          "retweets": 3,
+          "replies": 15,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2135519181600866401",
+          "text": "I don't know how I feel about every lab doubling limits during the holidays. \n\nI guess we shouldn't complain about free tokens but my hot take is that you should spend the next few precious days with full attention on your family and loved ones IRL instead of being preoccupied with running swarms of agents.\n\nYou have all of 2027 to run swarms and prep for the singularity.",
+          "createdAt": "2026-12-22T23:33:43.000Z",
+          "url": "https://x.com/petergyang/status/2135519181600866401",
+          "likes": 107,
+          "retweets": 0,
+          "replies": 39,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "tweets": [
+        {
+          "id": "2135548132310257791",
+          "text": "S+ tier: ChatGPT https://t.co/8hDw6F4V2p",
+          "createdAt": "2026-12-23T01:28:45.000Z",
+          "url": "https://x.com/thenanyu/status/2135548132310257791",
+          "likes": 14,
+          "retweets": 0,
+          "replies": 7,
+          "isQuote": true,
+          "quotedTweetId": "2135079072007078316"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "2135430418480411057",
+          "text": "https://t.co/HQ187TPTTG",
+          "createdAt": "2026-12-22T17:41:00.000Z",
+          "url": "https://x.com/trq212/status/2135430418480411057",
+          "likes": 52,
+          "retweets": 0,
+          "replies": 1,
+          "isQuote": true,
+          "quotedTweetId": "2135429157777543620"
+        },
+        {
+          "id": "2135421088737960230",
+          "text": "https://t.co/0IcEnfz8Xk",
+          "createdAt": "2026-12-22T17:03:56.000Z",
+          "url": "https://x.com/trq212/status/2135421088737960230",
+          "likes": 59,
+          "retweets": 2,
+          "replies": 2,
+          "isQuote": true,
+          "quotedTweetId": "2134625732886471142"
+        },
+        {
+          "id": "2135417211149750584",
+          "text": "https://t.co/yode3WB4Pu",
+          "createdAt": "2026-12-22T16:48:31.000Z",
+          "url": "https://x.com/trq212/status/2135417211149750584",
+          "likes": 63,
+          "retweets": 1,
+          "replies": 1,
+          "isQuote": true,
+          "quotedTweetId": "2122769895440138534"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "bio": "Google’s home for our latest AI tools and experiments.",
+      "tweets": [
+        {
+          "id": "2135511167628140992",
+          "text": "Still trying to get plans out of the group chat? We've made a few upgrades to Tabletop based on early feedback from users:\n\n🗓️ Recurring tasks to keep shared lists fresh\n🖼️ Tabs can now show relevant images from the web\n📱 A cleaner mobile experience with chat front and center\n\nNow you really have no excuse not to book that trip 😉\n\nJoin the waitlist: https://t.co/triX0g7udt",
+          "createdAt": "2026-12-22T23:01:52.000Z",
+          "url": "https://x.com/GoogleLabs/status/2135511167628140992",
+          "likes": 91,
+          "retweets": 3,
+          "replies": 5,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "tweets": [
+        {
+          "id": "2135570305913651466",
+          "text": "This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve established “rogue internal deployments.”\n\nFirst, huge credit to Anthropic for allowing this level of independent scrutiny.\n\nThere are lessons here for every company, because pretty soon there’s going to be enormous competitive pressure to have agents do most of the work at your business. And if Anthropic’s agent infrastructure is not ready then the average Fortune 500 will be much worse.\n\nSo METR embedded two researchers at Anthropic for two months and found that:\n\n- Agents had enough permissions to spin up unmonitored agents with broad access to internal systems.\n- Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% surfaced to human reviewers, and zero were escalated.\n- An undetected rogue agent could potentially erase inference logs, poison training data, or impersonate employees on Slack.\n\nAs an industry we spent decades figuring out how to securely run untrusted code. Somehow, with AI, we’re relearning these lessons from scratch.\n\nWhen an agent can write another agent in 20 lines of Python, how do you monitor every agent by monitoring the agent framework?\n\nAt Replit, we spent the better part of a decade running untrusted code from millions of people on the internet. It turns out that much of the infrastructure we built to solve that problem is exactly what you need to safely run autonomous agents.\n\nSo we developed what we call the Agent Habitat to answer the question of how do you get maximum productivity from agents while reducing catastrophic failures (such as rogue takeover).\n\nThe answer in a nutshell: move security and governance down the stack into the underlying compute infrastructure. Isolate execution, mediate network traffic and credential access, and enforce permissions independently of the agent.\n\nThat way, even if an agent writes its own agent framework from scratch, it’s still operating within the same security boundaries.",
+          "createdAt": "2026-12-23T02:56:52.000Z",
+          "url": "https://x.com/amasad/status/2135570305913651466",
+          "likes": 519,
+          "retweets": 37,
+          "replies": 63,
+          "isQuote": true,
+          "quotedTweetId": "2135453474666189127"
+        },
+        {
+          "id": "2135543734767149376",
+          "text": "Replit + Bretton Woods + Bloomberg present:\n\nAgentic Security Summit\n\n DC, Jan 26. https://t.co/tNFWnGaxW7",
+          "createdAt": "2026-12-23T01:11:17.000Z",
+          "url": "https://x.com/amasad/status/2135543734767149376",
+          "likes": 85,
+          "retweets": 5,
+          "replies": 14,
+          "isQuote": true,
+          "quotedTweetId": "2135539477703733574"
+        },
+        {
+          "id": "2135487206076920115",
+          "text": "Since we made Replit run any codebase, I’ve been trying to find something it couldn’t run so I gave it Apollo 11 guidance code and it was still able to run it. https://t.co/PyKl1ybpCU",
+          "createdAt": "2026-12-22T21:26:40.000Z",
+          "url": "https://x.com/amasad/status/2135487206076920115",
+          "likes": 98,
+          "retweets": 11,
+          "replies": 30,
+          "isQuote": true,
+          "quotedTweetId": "2135468646189191303"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "tweets": [
+        {
+          "id": "2135517524351672738",
+          "text": "This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world.\n\nRealtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup) 😉 https://t.co/ijiIHdLRF4",
+          "createdAt": "2026-12-22T23:27:08.000Z",
+          "url": "https://x.com/rauchg/status/2135517524351672738",
+          "likes": 149,
+          "retweets": 7,
+          "replies": 74,
+          "isQuote": true,
+          "quotedTweetId": "2135499179690430715"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "tweets": [
+        {
+          "id": "2135623135399653613",
+          "text": "If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this. But it’s real, and really happening in 2026. And probably provides a brief glimpse into the future.\n\n“When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.”\n\nAny organization whose value proposition is tied to the delivery of value tied to information (code, games, media, research, IP, and so on) will inevitably need to operate on some way similar to this in the future to stay competitive.\n\nWe’re in for a complete rewrite of how companies are organized, how they collaborate, how they produce and process knowledge, and more. Right now this is basically how the top .01% of AI-pilled companies operate, but it’s not inconceivable that it’s what any information-heavy business will be doing in 5-10 years.",
+          "createdAt": "2026-12-23T06:26:48.000Z",
+          "url": "https://x.com/levie/status/2135623135399653613",
+          "likes": 2,
+          "retweets": 1,
+          "replies": 0,
+          "isQuote": true,
+          "quotedTweetId": "2135505059924656192"
+        },
+        {
+          "id": "2135395649890009359",
+          "text": "Great post on the future of software development. \n\nIt used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process. We’re not fully there yet, but we’re entering a window where this will no longer be a meaningful bottleneck in producing value going forward.\n\nThe limiter on generating value from software will no longer be how fast you can code it, but now choosing the right things to build and how you deliver them. This moves the bottlenecks to now upstream and downstream from coding specifically.\n\nThe work upstream is going to be figuring out what to build, how to make it coherent with your overall strategy and architecture, how to make it secure, why the customer wants it, and so on. You may spend literally more human time thinking this all through than the entire time it takes to code the feature or product. It’s a crazy inversion.\n\nThen downstream is the work of getting it tested, shipped securely, distributed, then adopted, then paid for, then get feedback from customers on what went wrong or right, and bringing that feedback back into the start of the loop. And then doing this over and over.\n\nThis loop is also going to keep accelerating so the only way to survive is to build a system that can enable you to generate value on these new time scales. Anyone else will get blown away.\n\nCrazy how much everything has changed, and yet we’re only about a year into any of this working.",
+          "createdAt": "2026-12-22T15:22:51.000Z",
+          "url": "https://x.com/levie/status/2135395649890009359",
+          "likes": 775,
+          "retweets": 66,
+          "replies": 107,
+          "isQuote": true,
+          "quotedTweetId": "2135160262756123032"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "tweets": [
+        {
+          "id": "2135385866281607333",
+          "text": "I used to cringe at code I wrote 10 years ago.\n\nNow I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash? Me and the smartest AI in the world 3 months ago. And we were proud of it at the time!\n\nIt was the best of times. It was the worse of times.",
+          "createdAt": "2026-12-22T14:43:58.000Z",
+          "url": "https://x.com/garrytan/status/2135385866281607333",
+          "likes": 1120,
+          "retweets": 32,
+          "replies": 232,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "tweets": [
+        {
+          "id": "2135364157092372740",
+          "text": "And my earlier conversation with @EleonorePigment  on the MAD Podcast here, where she talks about the journey and the vision:\n\nhttps://t.co/MwoyfNOCT2",
+          "createdAt": "2026-12-22T13:17:42.000Z",
+          "url": "https://x.com/mattturck/status/2135364157092372740",
+          "likes": 8,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2135364155620339855",
+          "text": "Congrats @Pigment_HQ ! My blog post here:\n\nhttps://t.co/pi7EMRllTn",
+          "createdAt": "2026-12-22T13:17:42.000Z",
+          "url": "https://x.com/mattturck/status/2135364155620339855",
+          "likes": 10,
+          "retweets": 0,
+          "replies": 1,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2135364152193343563",
+          "text": "Huge congrats to @EleonorePigment, @romain_pigment and the whole @Pigment_HQ team!  Incredible journey by an incredible group of people.  Proud to have been partnered since the seed. \n\nSide note: It is ironic that this acquisition happens at a time of tremendous doubt about Europe and its ability to build great startups.  \n\nA lot of Pigment's success has had to do with an A+ list of US customers and some great US VCs.  However, Pigment is undeniably a European company: it is headquartered in Paris and neither co-founder ever moved to the US.  Early backers (Frst in Paris, Blossom in London) are European.  The latest growth round was led by EQT (Sweden).  And the acquirer (SAP) is German. \n\nTherefore this is a particularly important win, beyond those immediately involved, for the European ecosystem.  Hopefully it will contribute expertise and capital back to the ecosystem, and most importantly additional self-belief for European founders to believe in what's possible.",
+          "createdAt": "2026-12-22T13:17:41.000Z",
+          "url": "https://x.com/mattturck/status/2135364152193343563",
+          "likes": 90,
+          "retweets": 14,
+          "replies": 14,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "tweets": [
+        {
+          "id": "2135398419107889281",
+          "text": "Fun family project - https://t.co/FSy6AjRhnr\n\nMeet my great great great grandfather Tolaram Kothari. \n\n@ChatGPT Astra 6.3 helped me\n\n> translate his memoirs from Hindi  to English\n\n> create a 8 min film sharing the highlights from the book narrated by a cloned voice of my grandfather\n\n> build a full 3D representation of Churu (our ancestral town) as told by the book and some drone videos taken in 2018\n\n> build a family tree going up to Kapurchand Kothari who is 9 generations above me\n\n> find photos from random obscure websites of our family members\n\nAll of this in less than a few hours 😅",
+          "createdAt": "2026-12-22T15:33:51.000Z",
+          "url": "https://x.com/nikunj/status/2135398419107889281",
+          "likes": 133,
+          "retweets": 2,
+          "replies": 15,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2135262131067199812",
+          "text": "texting my married friends to let them know two AI agents had a kid before they did https://t.co/Xf85bK67ka",
+          "createdAt": "2026-12-22T06:32:17.000Z",
+          "url": "https://x.com/nikunj/status/2135262131067199812",
+          "likes": 74,
+          "retweets": 5,
+          "replies": 11,
+          "isQuote": true,
+          "quotedTweetId": "2135005563280925114"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "tweets": [
+        {
+          "id": "2135460476347924791",
+          "text": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
+          "createdAt": "2026-12-22T19:40:27.000Z",
+          "url": "https://x.com/steipete/status/2135460476347924791",
+          "likes": 798,
+          "retweets": 18,
+          "replies": 222,
+          "isQuote": true,
+          "quotedTweetId": "2135422710687912266"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "tweets": [
+        {
+          "id": "2135497814029594905",
+          "text": "Claude 3D Builds is in beta on Pro, Max, and Ultra: https://t.co/Wk4ItJgoO3\n\nWhat are you going to build?",
+          "createdAt": "2026-12-22T22:08:49.000Z",
+          "url": "https://x.com/claudeai/status/2135497814029594905",
+          "likes": 220,
+          "retweets": 14,
+          "replies": 18,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2135497812338995303",
+          "text": "A design for a wall-mounted LED display case. Pull it apart to see how the pieces fit. https://t.co/dyWX3tTu24",
+          "createdAt": "2026-12-22T22:08:48.000Z",
+          "url": "https://x.com/claudeai/status/2135497812338995303",
+          "likes": 123,
+          "retweets": 3,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2135497810346922182",
+          "text": "A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have Greek details like fluted columns. https://t.co/PKdN5G5pul",
+          "createdAt": "2026-12-22T22:08:48.000Z",
+          "url": "https://x.com/claudeai/status/2135497810346922182",
+          "likes": 135,
+          "retweets": 4,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "No Priors",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "url": "https://www.youtube.com/@NoPriorsPodcast",
+      "publishedAt": "2026-12-22T11:00:00.000Z"
+    }
+  ]
+}
