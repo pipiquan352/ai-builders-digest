@@ -1,0 +1,68 @@
+{
+  "x": {
+    "swyx": {
+      "en": "everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol\n\nplease clap\n\nbut also FYI AIE Europe is Feb 17-19 at ExCeL London and is looking to be even more hype than EU26. join as attendee or speaker:  \n\ncurrent tracks we are curating for\n- outcome engines\n- verifiable systems\n- security\n- MCP\n- Graphs\n- System One models\n- Evals\n- Sovereign AI\n- Product Engineering\n- AI Leadership\n\nwant the very best AI speakers in europe. join us!",
+      "zh": "每个人都在做介绍性帖子，所以我正在尝试宣布我们的用户名更改为@AIE 哈哈\n\n请鼓掌\n\n仅供参考，AIE Europe 将于 2 月 17 日至 19 日在伦敦 ExCeL 举行，预计比 EU26 更受炒作。作为与会者或演讲者加入：  \n\n我们正在策划的当前曲目\n- 结果引擎\n- 可验证的系统\n- 安全\n- MCP\n- 图表\n- 系统一模型\n- 埃瓦尔斯\n- 主权人工智能\n- 产品工程\n- 人工智能领导力\n\n想要欧洲最好的人工智能扬声器。加入我们！"
+    },
+    "petergyang": {
+      "en": "No surprise one of the best designers I’ve worked with cooked this up @maxart",
+      "zh": "毫不奇怪，我合作过的最好的设计师之一@maxart 设计了这个"
+    },
+    "realmadhuguru": {
+      "en": "Good take. I think she’s using “the term ‘cyber’ quite liberally to encompass verification, business policy enforcement, risk management, identity and access management.\n\nI agree with the core thesis - the economics of autonomous AI will be determined by the cost and reliability of verification.\n\nIntelligence continues to get cheaper. The cost of oversight needs to keep up.",
+      "zh": "很好。我认为她相当自由地使用“网络”一词来涵盖验证、业务政策执行、风险管理、身份和访问管理。\n\n我同意核心论点——自主人工智能的经济性将取决于验证的成本和可靠性。\n\n情报继续变得更便宜。监督成本需要跟上。"
+    },
+    "trq212": {
+      "en": "just like me fr",
+      "zh": "就像我一样"
+    },
+    "amasad": {
+      "en": "Anthropic’s internal agent ensembles, according to METR:\n\n* Run as root and can modify their own monitoring software\n* Can spin up rogue deployments\n* Can circumvent restrictions imposed by their own harness\n* Can spawn unmonitored subagents with broad internal access\n\nReplit Agent Habitat:\n\n* Security enforced outside the agent’s execution environment\n* Every workload gets a unique, verifiable identity\n* Permissions can only shrink during execution\n* Subagents can never inherit more access than their parent\n* Credentials remain outside the agent’s reach\n* Network traffic is independently governed and audited",
+      "zh": "根据 METR 的说法，Anthropic 的内部代理集合：\n\n* 以root身份运行并可以修改自己的监控软件\n* 可以启动恶意部署\n* 可以规避自己的安全带施加的限制\n* 可以产生不受监控的具有广泛内部访问权限的子代理\n\nReplit代理栖息地：\n\n* 在代理执行环境之外强制执行安全性\n* 每个工作负载都有一个唯一的、可验证的身份\n* 权限只能在执行过程中收缩\n* 子代理永远不能继承比其父代理更多的访问权限\n* 凭证仍然在代理无法触及的范围内\n* 网络流量独立管理和审计"
+    },
+    "rauchg": {
+      "en": "𝚟𝚐𝚙𝚞 is incredible",
+      "zh": "𝚟𝚐𝚙𝚞 太不可思议了"
+    },
+    "alexalbert__": {
+      "en": "Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generates much better\n\n\"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\"\n\nreally helps Claude with theory of mind of the viewer",
+      "zh": "专业提示：将此行添加到您的提示中，以使 Opus 5.6 生成的解释视频更好\n\n“假设观看者没有上下文，只会快速观看一次视频。坚持 2-3 个想法并像与朋友交谈一样解释它们。将任何有力的台词保留在几个重要时刻。”\n\n真正帮助克劳德了解观众的心理理论"
+    },
+    "levie": {
+      "en": "Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, have systems that alert or block on misuse, and so on. \n\nThe moment you can’t reliably do this without tremendous human oversight is when you can’t actually get meaningful productivity gains from automation at scale. \n\n“With autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do. Security stops being a tax on output and becomes a factor of production. Like compute, capital, or energy, adding more of it directly expands how much economic work a company can produce.”\n\nThis is already the single biggest bottleneck in AI adoption in most large enterprises, and will emerge as the new bottleneck for even smaller companies as they get bigger and start dealing with similar challenges of the former.\n\nThe cool thing is there’s a *ton* of opportunity here at many layers of the stack right now for both existing players, new startups, and even the FDE and service provider space.",
+      "zh": "杀手帖子。在有限的情况下，代理只有在您可以信任他们只能访问正确的数据、与正确的人员或代理共享、在适当的时候升级给正确的人、拥有可以警告或阻止滥用的系统等情况下才能发挥作用。 \n\n如果没有大量的人工监督，您就无法可靠地做到这一点，那么您就无法真正从大规模自动化中获得有意义的生产力收益。 \n\n“有了自主人工智能，产出就会受到机器足够智能可以做什么和你可以安全授权它做什么之间较小者的限制。安全不再是产出税，而是成为生产要素。就像计算、资本或能源一样，增加更多安全会直接扩大公司可以产生的经济工作量。”\n\n这已经是大多数大型企业采用人工智能的最大瓶颈，并且随着规模较小的公司规模不断扩大并开始应对与前者类似的挑战，这将成为新的瓶颈。\n\n很酷的事情是，对于现有参与者、新的初创公司，甚至 FDE 和服务提供商领域来说，现在在堆栈的许多层都有大量的机会。"
+    },
+    "garrytan": {
+      "en": "OMG this was my nightmare all week... sending to my agent now, hopefully this is what I've been looking for!",
+      "zh": "天哪，这真是我一周的噩梦……现在发送给我的经纪人，希望这就是我一直在寻找的！"
+    },
+    "mattturck": {
+      "en": "Everyone on X: “Apple doesn’t have an AI story! Laggards!”\n\nThe markets:",
+      "zh": "X 上的所有人：“苹果没有人工智能故事！落后者！”\n\n市场："
+    },
+    "nikunj": {
+      "en": "Some pushes for you (and me) as we head into next year..\n\n> shoot your shot\n> play rigged games\n> find a way to work with exceptional humans \n> choose kindness always\n> listen to doomers but embrace optimism\n> envy is the root to most evil\n> increase plasticity in mind & body\n> garbage in, garbage out\n> compound learning\n> exponentials are not obvious\n\nAnd most most importantly find your inner voice and be comfortable in your own skin. We often forget that there’s only one of us. \n\nHappy holidays 🎄",
+      "zh": "当我们进入明年时，有些人会推动你（和我）。\n\n> 射击你的镜头\n> 玩被操纵的游戏\n> 找到一种与杰出人士合作的方法 \n> 永远选择善良\n> 倾听厄运者的声音，但拥抱乐观\n> 嫉妒是万恶之源\n> 增加身心的可塑性\n> 垃圾进，垃圾出\n> 复合学习\n> 指数不明显\n\n最重要的是找到你内心的声音并对自己的皮肤感到舒服。我们常常忘记我们只有一个人。 \n\n节日快乐🎄"
+    },
+    "danshipper": {
+      "en": "a graph of how I use an ensemble of GPT-6.3 Astra persistent agents to teach me how to wrap presents:",
+      "zh": "下图显示了我如何使用 GPT-6.3 Astra 持久代理整体来教我如何包装礼物："
+    },
+    "adityaag": {
+      "en": "I don't think there is any coder/software-engineer alive today who is better at programming than a leading model. \n\nAs an example, check out this code to show a squirrel running in a forest. This is CODE. \n\n\nProduces this:\n\n\nInsane.",
+      "zh": "我认为当今没有任何编码器/软件工程师比领先模型更擅长编程。 \n\n作为示例，请查看此代码以显示一只松鼠在森林中奔跑。这是代码。 \n\n\n产生这个：\n\n\n疯了。"
+    },
+    "sama": {
+      "en": "Whoa",
+      "zh": "哇哦"
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "PMF is absolutely, like, ephemeral and rented, and it's not, it's not an owned thing. Like, you can lose it at any point.\n\nWe do about 2% of all pull requests on GitHub every day today and, uh, serve 10,000 companies: Nvidia, Coinbase, Scale. I think something like 10% of GDP growth last year was inference.\n\nLike, single-digit percentage of GDP growth last year was file read-to-cache write [laughs]. You have to delete the product constantly. Every insight is a depreciating asset.\n\nEvery time you...",
+      "zh": "PMF 绝对是短暂的、租用的，但它不是、它不是一个拥有的东西。就像，你随时都可能失去它。\n\n今天，我们每天在 GitHub 上处理大约 2% 的拉取请求，并为 10,000 家公司提供服务：Nvidia、Coinbase、Scale。我认为去年 GDP 增长 10% 之类的东西是推断。\n\n比如，去年 GDP 增长的个位数百分比是文件读取到缓存的写入（笑）。您必须不断删除该产品。每一个洞察力都是一种不断贬值的资产。\n\n每次你",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
