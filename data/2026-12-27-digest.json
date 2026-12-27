@@ -1,0 +1,52 @@
+{
+  "x": {
+    "swyx": {
+      "en": "elon confirmed link in top post is not deboosted for \"over a year\". i was calling this out in late 2024.\n\nmost social media received wisdom is cargo culting\n\n\"last post went viral because we turned around three times and sneezed when mercury was in retrograde\" \n\nfuck that life. poast your best shit at all times in ways that future you would be proud. the lion does not concern himself with the posting habits of sheep.",
+      "zh": ""
+    },
+    "bcherny": {
+      "en": "A fun prompt to try on large brownfield codebases",
+      "zh": ""
+    },
+    "thsottiaux": {
+      "en": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "Best model of 2026: Gemini 4 Neon\nBest agent of 2026: Grok @bot",
+      "zh": ""
+    },
+    "thenanyu": {
+      "en": "Very sensible regulation would be to disclose AI agents in user comms. \n\nI’m perfectly fine talking to AI support in most cases but it should be mandatory to be transparent about it.\n\nHas wide ranging implications for things like reply bots and uhh… paid content subscriptions",
+      "zh": ""
+    },
+    "trq212": {
+      "en": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "Pay 3,000 years worth of taxes with interest.",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "\"You should not own a brain, it's too dangerous! Imagine what it could do.\"",
+      "zh": ""
+    },
+    "levie": {
+      "en": "There’s never been a point in technology history where two extremely similar teams, with roughly the same budget, and the same level of talent, could have a 10-20x difference in output simply based on the choices they make in their tech and processes.\n\nThe underlying technology, workflows, and systems that are implemented to empower people to be able to work with agents are driving the greatest gap in execution that we’ve ever seen. Your model and harness, how you test and review code, your ability to parallelize agentic work, the ability to give agents the right context, and a few other choices are having night and day differences in output right now.\n\nWe're at a point, increasingly, where you can effectively guess a team or company's tech stack simply by looking at their velocity. Or, conversely, you can understand how quickly or slowly they're going to be based on their choices in architecture. \n\nIn 2027, this is going to show up as a major driver in differences in the kinds of output that teams and companies get from AI. The differences were conceptual in 2025, just showing I ital signs of what this would look like in 2026, and will be stark by 2027.\n\nIf you get to design your processes from scratch it’s an amazing advantage right now. For everyone else the project is to adopt the best practices from the teams doing it the best as quickly as possible.",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "⛵",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Latent Space": {
+      "en": "Models actually know when they're cheating, like they represent the concept of cheating really crisply. There's information that's privileged in the activations.\n\nEven if it didn't cheat in the rollout, it was thinking about it in some sense Yeah. Hey, listeners. We hope you had a very merry Christmas.\n\nUnfortunately, AI doesn't take holidays like humans do, and there's just a lot of news around alignment and safety, security, and monitoring of agents this week.\n\nAnd so we wanted to use this epi...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
