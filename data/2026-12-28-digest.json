@@ -1,0 +1,40 @@
+{
+  "x": {
+    "swyx": {
+      "en": "seeking 200m to buy a hotel\n\n(i have a very specific hotel in mind, want to start high end)",
+      "zh": ""
+    },
+    "thsottiaux": {
+      "en": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "Nothing makes me roll my eyes more than seeing all the gamers on Reddit say AI can't create anything good. How much of a luddite do you have to be to be so in denial.",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "Bro created a virtual H1-B body shop 😭",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "Mountain Dew solved P vs NP. This must be the zk-SNARK of their Lean proof",
+      "zh": ""
+    },
+    "levie": {
+      "en": "The agent bitter lesson is a very real thing. The half-life on the scaffolding you build to make your agents effective is nothing like anything we’ve seen in tech before. \n\nYour agent architecture is probably changing in very fundamental ways every 3-6 months because the latest capabilities of models obliterate the need for many of the crutches you put in place to make agents effective. \n\n2 years ago you spent most of your time constraining agents to do precisely what you wanted, successfully. But based on model progress today, right now the exact opposite is generally the goal. Dramatically expanding what an agent can do safely generally is the new project for most agent teams.\n\nThe best solution is to have a highly flexible architecture and absolutely no sentimentality around prior design choices. You need to drop things you’ve spent quarters or years building the second a model makes them unnecessary. Keeping them around will almost always hinder the performance of your agents.",
+      "zh": ""
+    },
+    "danshipper": {
+      "en": "as a 90s kid this is how the actors in the new Harry Potter look to me",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "Unsupervised Learning": {
+      "en": "Speaker 1 | 00:00 - 00:25\nThis is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that economies of scale that go to cloud compute would generally favor the hyperscalers and their associates as an anthropic of an AI, just sucking up all the supply in the world. They would, given the chance. NVIDIA wants a healthy, diverse ecosystem of people who can buy their chips. Because they play the five or ten year game as opposed to the one year game, they have explicitly allocated mo...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
