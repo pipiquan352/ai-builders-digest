@@ -1,0 +1,52 @@
+{
+  "x": {
+    "swyx": {
+      "en": "anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade\n\n(for the record i think some of this is overreacting but the sentiment is what it is and some of these are def own goals as @lulumeservey has pointed out)",
+      "zh": ""
+    },
+    "thsottiaux": {
+      "en": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "zh": ""
+    },
+    "petergyang": {
+      "en": "I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @edwinarbus who have built their whole careers on being developer first.\n\nI hope they can understand that they've lost alot of trust with devs (and not just devs on X) and should be careful shipping stuff that damages it further.\n\nBrand is a really important asset to protect and that starts with  humility and just listening and responding, no matter how smart you think you are.",
+      "zh": ""
+    },
+    "thenanyu": {
+      "en": "Soon",
+      "zh": ""
+    },
+    "trq212": {
+      "en": "I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work or write notes when I’m done.",
+      "zh": ""
+    },
+    "amasad": {
+      "en": "At least the last generation of Big Tech spied on you but gave you the product for free.\n\nThis new Big Tech will spy on you AND make you pay for it.\n\nYou’d have to have no self-respect to be okay with such a deal.",
+      "zh": ""
+    },
+    "rauchg": {
+      "en": "Show me your best ship of 2026",
+      "zh": ""
+    },
+    "levie": {
+      "en": "Been in software for 25 years and in less than 1 year the entire thing has flipped. \n\nThe entirety of creating software since the beginning was that you were constrained on how hard it was to write code, so shipping could never outrun the design and planning process even if you tried your hardest. The long pole was generally always the time it took to build what you were imagining.\n\nNow it’s all inverted. Writing the code is going to become the fastest part of the whole exercise, and the planning and then delivery will be trying to keep up for dear life. 2 major bottlenecks are emerging: (1) knowing the right, coherent things to build for your customers a few steps ahead of the coding, and (2) getting product to customers in a safe, secure, and reliable way. \n\nThere will be a huge premium on the companies that can build systems that support the front and back end of delivering software into market at agent speed. And inevitably this is going to fundamentally change most of the practices of a tech company.\n\nProduct management (or equivalent) has to move about 10X quicker than before, somehow staying extremely close to customer problems and coming up with coherent approaches to how it all comes together. Design systems are going to be gold because you can’t be bottlenecked on UX. \n\nYour testing, code review, and security infra have to be wildly upgraded to ensure you’re not slowed down after the coding agents are done. And even product marketing and adoption is fundamentally different because the release planning cycles of the past no longer work.\n\nTech companies are going to look entirely different in the next year, basically time to rethink everything.",
+      "zh": ""
+    },
+    "nikunj": {
+      "en": "Ranakpur 🙏",
+      "zh": ""
+    },
+    "danshipper": {
+      "en": "my body feels this",
+      "zh": ""
+    }
+  },
+  "podcasts": {
+    "The MAD Podcast with Matt Turck": {
+      "en": "Speaker 1 | 00:00 - 00:22\nThink about what an LLM is today, it's a model of a very old and very experienced person. I mean, who's been exposed to everything. Like, no one has that level of experience. It's absolutely drowning in dogma. The more that I feed you great creative output, even your own great creative output, the more that you're reinforcing, mimicking past creative acts.\n\nSpeaker 1 | 00:22 - 00:38\nBut that's the wrong lesson when it comes to creativity. Creativity is all about divergi...",
+      "zh": "",
+      "takeaway_en": "",
+      "takeaway_zh": ""
+    }
+  }
+}
