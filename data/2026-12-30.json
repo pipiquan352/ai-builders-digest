@@ -1,0 +1,313 @@
+{
+  "generatedAt": "2026-12-30T23:36:26.586Z",
+  "x": [
+    {
+      "source": "x",
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+      "tweets": [
+        {
+          "id": "2138150729554829402",
+          "text": "imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon",
+          "createdAt": "2026-12-30T05:50:33.000Z",
+          "url": "https://x.com/swyx/status/2138150729554829402",
+          "likes": 27,
+          "retweets": 2,
+          "replies": 5,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2138074809145917542",
+          "text": "on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it feels really nice to root for the little guy, i hope his substack does well https://t.co/Pases8EYEc",
+          "createdAt": "2026-12-30T00:48:52.000Z",
+          "url": "https://x.com/swyx/status/2138074809145917542",
+          "likes": 50,
+          "retweets": 0,
+          "replies": 15,
+          "isQuote": true,
+          "quotedTweetId": "2137901673624518874"
+        },
+        {
+          "id": "2138042198377803999",
+          "text": "assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence\n\ninput-blocking compacting is an antipattern and needs to die in 2027. it's an embarrassment that Codex/ClaudeCode/etc still have it to this day*\n\nslow agi is artificial intelligence but is not artificial life\n\nCoT/looping reasoning is getting more efficient every generation, but is a dead end for use by the general population and for deeply focused synchronous live cowork. SkyDive/Thinky Interaction/Gemini Live launches this month were a big swing back towards the right direction.\n\n*solved by bot/dot/duet patterns but nobody has committed to it being primary",
+          "createdAt": "2026-12-29T22:39:17.000Z",
+          "url": "https://x.com/swyx/status/2138042198377803999",
+          "likes": 61,
+          "retweets": 2,
+          "replies": 102,
+          "isQuote": true,
+          "quotedTweetId": "2138037099593187383"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "2138086935554113935",
+          "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw",
+          "createdAt": "2026-12-30T01:37:03.000Z",
+          "url": "https://x.com/thsottiaux/status/2138086935554113935",
+          "likes": 16399,
+          "retweets": 737,
+          "replies": 3629,
+          "isQuote": true,
+          "quotedTweetId": "2138064766333804799"
+        },
+        {
+          "id": "2138064766333804799",
+          "text": "When is a good time?",
+          "createdAt": "2026-12-30T00:08:58.000Z",
+          "url": "https://x.com/thsottiaux/status/2138064766333804799",
+          "likes": 12884,
+          "retweets": 328,
+          "replies": 9173,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2137980066672112019",
+          "text": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
+          "createdAt": "2026-12-29T18:32:24.000Z",
+          "url": "https://x.com/thsottiaux/status/2137980066672112019",
+          "likes": 14054,
+          "retweets": 256,
+          "replies": 11378,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "tweets": [
+        {
+          "id": "2138035394331758634",
+          "text": "Folks in Japan are very nice to my 2 girls except when they accidentally step on wooden floors without taking off their shoes then some of older folks really get freaked out.\n\nLesson learned.",
+          "createdAt": "2026-12-29T22:12:15.000Z",
+          "url": "https://x.com/petergyang/status/2138035394331758634",
+          "likes": 39,
+          "retweets": 0,
+          "replies": 11,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "tweets": [
+        {
+          "id": "2138059920809632148",
+          "text": "If you can’t think of anything else to do right now, just have skydive get rid of all those old addresses and expired credit cards that Apple keeps trying to auto fill for you https://t.co/FJEtVN5KgG",
+          "createdAt": "2026-12-29T23:49:43.000Z",
+          "url": "https://x.com/thenanyu/status/2138059920809632148",
+          "likes": 25,
+          "retweets": 0,
+          "replies": 1,
+          "isQuote": true,
+          "quotedTweetId": "2137770912275718454"
+        },
+        {
+          "id": "2137988096197378496",
+          "text": "Now we can get Luka https://t.co/sozLo32gp2",
+          "createdAt": "2026-12-29T19:04:18.000Z",
+          "url": "https://x.com/thenanyu/status/2137988096197378496",
+          "likes": 22,
+          "retweets": 0,
+          "replies": 6,
+          "isQuote": true,
+          "quotedTweetId": "2137978369392435211"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "tweets": [
+        {
+          "id": "2138072611011621004",
+          "text": "AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+          "createdAt": "2026-12-30T00:40:08.000Z",
+          "url": "https://x.com/amasad/status/2138072611011621004",
+          "likes": 1769,
+          "retweets": 220,
+          "replies": 34,
+          "isQuote": true,
+          "quotedTweetId": "2137979876678525100"
+        },
+        {
+          "id": "2138050687787221395",
+          "text": "3D slop era.",
+          "createdAt": "2026-12-29T23:13:01.000Z",
+          "url": "https://x.com/amasad/status/2138050687787221395",
+          "likes": 869,
+          "retweets": 41,
+          "replies": 131,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2137803751914405904",
+          "text": "If a Riemann Hypothesis is solved and no one is around to understand it, is it still solved?",
+          "createdAt": "2026-12-29T06:51:47.000Z",
+          "url": "https://x.com/amasad/status/2137803751914405904",
+          "likes": 4339,
+          "retweets": 207,
+          "replies": 506,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "tweets": [
+        {
+          "id": "2138091180613398757",
+          "text": "20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.\n\nThe pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.\n\nIn return you got architecture-optimized programs and you got to feel hardcore 😂\n\nI think Gentoo never fully took off beyond a niche of early adopters, because the time spent literally compiling your entire operating system + all applications was not tenable. I went back to Debian.\n\nFast forward, it does feel like we're headed to (already in?) a Gentoo-esque era of personal computing. This time, all software personalized to you, secured, built and verified by coding agents.\n\nI suspect this won't just be 'cool', but necessary. Foundational building blocks will come from open source, and not every wheel will be reinvented. But there'll be a last mile of software composition that'll continuously make your computer ultra-fast, ultra-custom and more secure than trusting opaque third-party binaries.",
+          "createdAt": "2026-12-30T01:53:55.000Z",
+          "url": "https://x.com/rauchg/status/2138091180613398757",
+          "likes": 420,
+          "retweets": 19,
+          "replies": 119,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2138007487752372594",
+          "text": "I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.\n\nI think 100% of the time it’s been expert and seasoned engineers who spend every day and night thinking about software. From systems engineering breakthroughs, to cybersecurity discoveries.\n\nThere’s probably a carve out for games, where the artistic component shines through. But I’ve noticed non-experts struggle with the last mile of what makes something truly great, like performance and product usability.\n\nMaybe the tldr is that AI has a “rich get richer” effect for experts, they produce more and higher quality stuff. It’s worth becoming great!",
+          "createdAt": "2026-12-29T20:21:21.000Z",
+          "url": "https://x.com/rauchg/status/2138007487752372594",
+          "likes": 651,
+          "retweets": 29,
+          "replies": 184,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "tweets": [
+        {
+          "id": "2138039505995419876",
+          "text": "AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news.\n\nThe scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. \n\nIf you care about a problem enough to start, you are suddenly so close to having it be fixed. And that's a hop skip from fixing it for others. That's a startup.",
+          "createdAt": "2026-12-29T22:28:35.000Z",
+          "url": "https://x.com/garrytan/status/2138039505995419876",
+          "likes": 830,
+          "retweets": 59,
+          "replies": 205,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2138036358736392320",
+          "text": "My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.\n\nThe quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. \n\nI disagree that AI makes founders obsolete. I think it makes way more of them.",
+          "createdAt": "2026-12-29T22:16:05.000Z",
+          "url": "https://x.com/garrytan/status/2138036358736392320",
+          "likes": 1949,
+          "retweets": 68,
+          "replies": 292,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "tweets": [
+        {
+          "id": "2137916819474419864",
+          "text": "France has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridiculing it, hating it, loving it, vacationing to it, and otherwise reacting to and interacting with it is wild, for a country that represents &lt;1% of the world population.",
+          "createdAt": "2026-12-29T14:21:04.000Z",
+          "url": "https://x.com/mattturck/status/2137916819474419864",
+          "likes": 984,
+          "retweets": 99,
+          "replies": 107,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "tweets": [
+        {
+          "id": "2137925211043364898",
+          "text": "few https://t.co/4Z5odOaIYC",
+          "createdAt": "2026-12-29T14:54:25.000Z",
+          "url": "https://x.com/danshipper/status/2137925211043364898",
+          "likes": 14,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": true,
+          "quotedTweetId": "2137924147099378070"
+        },
+        {
+          "id": "2137837529751494941",
+          "text": "Impt thing to grok in this era:\n\nTaste is not a “thing”. Once it becomes a thing it is no longer taste.",
+          "createdAt": "2026-12-29T09:06:00.000Z",
+          "url": "https://x.com/danshipper/status/2137837529751494941",
+          "likes": 87,
+          "retweets": 4,
+          "replies": 41,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "tweets": [
+        {
+          "id": "2137973938475147596",
+          "text": "https://t.co/ddG8A3KRIK",
+          "createdAt": "2026-12-29T18:08:03.000Z",
+          "url": "https://x.com/adityaag/status/2137973938475147596",
+          "likes": 187,
+          "retweets": 24,
+          "replies": 8,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-29T21:57:06.000Z"
+    }
+  ]
+}
